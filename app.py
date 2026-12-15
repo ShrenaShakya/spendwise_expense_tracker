@@ -1,7 +1,19 @@
 from flask import Flask, jsonify
+from config import Config
+from db import init_db
+import auth
 
 #initialize flask application
 app = Flask(__name__)
+
+#load configuration
+app.config.from_object(Config)
+
+#register authentication routes
+app.register_blueprint(auth.bp)
+
+#initialize database
+init_db()
 
 #Home route
 @app.get('/')
