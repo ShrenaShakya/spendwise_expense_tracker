@@ -1,0 +1,1505 @@
+transaction_id,user_id,transaction_type,amount_npr,category,description,merchant,payment_method,transaction_date
+SW00001,demo_user_001,income,45000.0,Salary,Monthly salary,Employer,Bank Transfer,2025-12-01
+SW00002,demo_user_001,expense,143.05,Transport,Local travel,Ride Service,Digital Wallet,2025-12-01
+SW00003,demo_user_001,expense,394.82,Food,Meal or snacks,Restaurant,Debit Card,2025-12-02
+SW00004,demo_user_001,expense,158.39,Transport,Local travel,Ride Service,Cash,2025-12-03
+SW00005,demo_user_001,expense,216.03,Entertainment,Leisure,Entertainment Venue,Credit Card,2025-12-03
+SW00006,demo_user_001,expense,695.98,Other,Miscellaneous,Local Market,Cash,2025-12-03
+SW00007,demo_user_001,expense,1158.64,Health,Health expense,Health Store,Credit Card,2025-12-04
+SW00008,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2025-12-05
+SW00009,demo_user_001,expense,379.2,Food,Meal or snacks,Restaurant,Debit Card,2025-12-05
+SW00010,demo_user_001,expense,223.33,Transport,Local travel,Ride Service,Digital Wallet,2025-12-06
+SW00011,demo_user_001,expense,716.63,Food,Meal or snacks,Restaurant,Credit Card,2025-12-07
+SW00012,demo_user_001,expense,2064.61,Groceries,Household groceries,Grocery Store,Bank Transfer,2025-12-09
+SW00013,demo_user_001,expense,174.04,Transport,Local travel,Ride Service,Bank Transfer,2025-12-09
+SW00014,demo_user_001,expense,211.61,Transport,Local travel,Ride Service,Bank Transfer,2025-12-10
+SW00015,demo_user_001,expense,1159.52,Utilities,Utility bill,Utility Provider,Credit Card,2025-12-12
+SW00016,demo_user_001,expense,2140.72,Groceries,Household groceries,Grocery Store,Bank Transfer,2025-12-13
+SW00017,demo_user_001,expense,150.14,Transport,Local travel,Ride Service,Debit Card,2025-12-13
+SW00018,demo_user_001,expense,314.69,Entertainment,Leisure,Entertainment Venue,Credit Card,2025-12-13
+SW00019,demo_user_001,expense,802.55,Food,Meal or snacks,Restaurant,Digital Wallet,2025-12-15
+SW00020,demo_user_001,expense,6340.22,Health,Health expense,Health Store,Credit Card,2025-12-16
+SW00021,demo_user_001,expense,133.61,Transport,Local travel,Ride Service,Cash,2025-12-18
+SW00022,demo_user_001,expense,190.53,Entertainment,Leisure,Entertainment Venue,Cash,2025-12-19
+SW00023,demo_user_001,expense,925.49,Education,Learning expense,Education Center,Credit Card,2025-12-19
+SW00024,demo_user_001,expense,1406.17,Utilities,Utility bill,Utility Provider,Credit Card,2025-12-20
+SW00025,demo_user_001,expense,338.38,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2025-12-20
+SW00026,demo_user_001,expense,151.0,Transport,Local travel,Ride Service,Debit Card,2025-12-21
+SW00027,demo_user_001,expense,236.46,Transport,Local travel,Ride Service,Bank Transfer,2025-12-21
+SW00028,demo_user_001,expense,417.32,Entertainment,Leisure,Entertainment Venue,Cash,2025-12-21
+SW00029,demo_user_001,expense,538.05,Food,Meal or snacks,Restaurant,Credit Card,2025-12-22
+SW00030,demo_user_001,expense,2124.2,Shopping,Shopping,Retail Store,Debit Card,2025-12-22
+SW00031,demo_user_001,expense,109.39,Transport,Local travel,Ride Service,Credit Card,2025-12-23
+SW00032,demo_user_001,expense,423.88,Food,Meal or snacks,Restaurant,Bank Transfer,2025-12-24
+SW00033,demo_user_001,expense,1239.9,Groceries,Household groceries,Grocery Store,Debit Card,2025-12-25
+SW00034,demo_user_001,expense,279.07,Transport,Local travel,Ride Service,Debit Card,2025-12-25
+SW00035,demo_user_001,expense,208.42,Transport,Local travel,Ride Service,Debit Card,2025-12-26
+SW00036,demo_user_001,expense,517.86,Food,Meal or snacks,Restaurant,Digital Wallet,2025-12-30
+SW00037,demo_user_001,income,45180.0,Salary,Monthly salary,Employer,Bank Transfer,2026-01-01
+SW00038,demo_user_001,expense,362.21,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-01
+SW00039,demo_user_001,expense,119.8,Transport,Local travel,Ride Service,Debit Card,2026-01-01
+SW00040,demo_user_001,expense,2665.93,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-01-02
+SW00041,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-01-03
+SW00042,demo_user_001,expense,275.9,Food,Meal or snacks,Restaurant,Bank Transfer,2026-01-03
+SW00043,demo_user_001,expense,522.02,Food,Meal or snacks,Restaurant,Bank Transfer,2026-01-04
+SW00044,demo_user_001,expense,258.23,Food,Meal or snacks,Restaurant,Bank Transfer,2026-01-05
+SW00045,demo_user_001,expense,252.57,Transport,Local travel,Ride Service,Debit Card,2026-01-05
+SW00046,demo_user_001,expense,209.29,Food,Meal or snacks,Restaurant,Bank Transfer,2026-01-06
+SW00047,demo_user_001,expense,168.6,Transport,Local travel,Ride Service,Bank Transfer,2026-01-06
+SW00048,demo_user_001,expense,284.18,Transport,Local travel,Ride Service,Debit Card,2026-01-06
+SW00049,demo_user_001,expense,1036.03,Shopping,Shopping,Retail Store,Cash,2026-01-06
+SW00050,demo_user_001,expense,181.78,Food,Meal or snacks,Restaurant,Bank Transfer,2026-01-07
+SW00051,demo_user_001,expense,1314.16,Groceries,Household groceries,Grocery Store,Cash,2026-01-09
+SW00052,demo_user_001,expense,248.51,Food,Meal or snacks,Restaurant,Cash,2026-01-10
+SW00053,demo_user_001,expense,248.7,Food,Meal or snacks,Restaurant,Credit Card,2026-01-11
+SW00054,demo_user_001,expense,343.3,Shopping,Shopping,Retail Store,Debit Card,2026-01-12
+SW00055,demo_user_001,expense,155.28,Transport,Local travel,Ride Service,Bank Transfer,2026-01-14
+SW00056,demo_user_001,expense,351.37,Food,Meal or snacks,Restaurant,Debit Card,2026-01-15
+SW00057,demo_user_001,expense,2759.65,Utilities,Utility bill,Utility Provider,Debit Card,2026-01-15
+SW00058,demo_user_001,expense,317.61,Shopping,Shopping,Retail Store,Cash,2026-01-15
+SW00059,demo_user_001,expense,608.04,Education,Learning expense,Education Center,Cash,2026-01-16
+SW00060,demo_user_001,expense,378.25,Food,Meal or snacks,Restaurant,Cash,2026-01-17
+SW00061,demo_user_001,expense,1769.41,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-01-18
+SW00062,demo_user_001,expense,322.88,Transport,Local travel,Ride Service,Digital Wallet,2026-01-19
+SW00063,demo_user_001,expense,281.88,Other,Miscellaneous,Local Market,Digital Wallet,2026-01-22
+SW00064,demo_user_001,expense,882.47,Groceries,Household groceries,Grocery Store,Credit Card,2026-01-23
+SW00065,demo_user_001,expense,125.42,Transport,Local travel,Ride Service,Cash,2026-01-23
+SW00066,demo_user_001,expense,315.94,Transport,Local travel,Ride Service,Bank Transfer,2026-01-23
+SW00067,demo_user_001,expense,178.49,Transport,Local travel,Ride Service,Cash,2026-01-24
+SW00068,demo_user_001,expense,1001.68,Health,Health expense,Health Store,Cash,2026-01-26
+SW00069,demo_user_001,expense,476.38,Other,Miscellaneous,Local Market,Cash,2026-01-26
+SW00070,demo_user_001,expense,218.63,Food,Meal or snacks,Restaurant,Credit Card,2026-01-27
+SW00071,demo_user_001,expense,198.36,Transport,Local travel,Ride Service,Credit Card,2026-01-27
+SW00072,demo_user_001,expense,549.81,Shopping,Shopping,Retail Store,Digital Wallet,2026-01-28
+SW00073,demo_user_001,expense,454.18,Education,Learning expense,Education Center,Cash,2026-01-28
+SW00074,demo_user_001,expense,193.32,Food,Meal or snacks,Restaurant,Bank Transfer,2026-01-31
+SW00075,demo_user_001,expense,134.0,Food,Meal or snacks,Restaurant,Debit Card,2026-01-31
+SW00076,demo_user_001,income,45360.0,Salary,Monthly salary,Employer,Bank Transfer,2026-02-01
+SW00077,demo_user_001,expense,100.49,Transport,Local travel,Ride Service,Debit Card,2026-02-01
+SW00078,demo_user_001,expense,689.8,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-02-01
+SW00079,demo_user_001,expense,2680.65,Shopping,Shopping,Retail Store,Bank Transfer,2026-02-02
+SW00080,demo_user_001,expense,349.97,Food,Meal or snacks,Restaurant,Credit Card,2026-02-03
+SW00081,demo_user_001,expense,194.19,Food,Meal or snacks,Restaurant,Debit Card,2026-02-03
+SW00082,demo_user_001,expense,2135.35,Groceries,Household groceries,Grocery Store,Credit Card,2026-02-03
+SW00083,demo_user_001,expense,220.55,Food,Meal or snacks,Restaurant,Bank Transfer,2026-02-04
+SW00084,demo_user_001,expense,243.34,Food,Meal or snacks,Restaurant,Credit Card,2026-02-04
+SW00085,demo_user_001,expense,475.71,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-02-04
+SW00086,demo_user_001,expense,1285.54,Groceries,Household groceries,Grocery Store,Credit Card,2026-02-04
+SW00087,demo_user_001,expense,166.51,Transport,Local travel,Ride Service,Cash,2026-02-04
+SW00088,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-02-05
+SW00089,demo_user_001,expense,181.03,Food,Meal or snacks,Restaurant,Cash,2026-02-06
+SW00090,demo_user_001,expense,616.73,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-02-07
+SW00091,demo_user_001,expense,1788.59,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-02-07
+SW00092,demo_user_001,expense,202.24,Transport,Local travel,Ride Service,Debit Card,2026-02-09
+SW00093,demo_user_001,expense,247.48,Transport,Local travel,Ride Service,Cash,2026-02-13
+SW00094,demo_user_001,expense,236.09,Transport,Local travel,Ride Service,Bank Transfer,2026-02-13
+SW00095,demo_user_001,expense,202.07,Transport,Local travel,Ride Service,Digital Wallet,2026-02-13
+SW00096,demo_user_001,expense,264.05,Food,Meal or snacks,Restaurant,Debit Card,2026-02-17
+SW00097,demo_user_001,expense,143.34,Transport,Local travel,Ride Service,Debit Card,2026-02-17
+SW00098,demo_user_001,expense,97.35,Food,Meal or snacks,Restaurant,Bank Transfer,2026-02-18
+SW00099,demo_user_001,expense,164.34,Transport,Local travel,Ride Service,Bank Transfer,2026-02-18
+SW00100,demo_user_001,expense,323.88,Food,Meal or snacks,Restaurant,Debit Card,2026-02-20
+SW00101,demo_user_001,expense,173.19,Transport,Local travel,Ride Service,Cash,2026-02-20
+SW00102,demo_user_001,expense,1109.6,Health,Health expense,Health Store,Bank Transfer,2026-02-20
+SW00103,demo_user_001,expense,178.33,Food,Meal or snacks,Restaurant,Cash,2026-02-21
+SW00104,demo_user_001,expense,267.17,Food,Meal or snacks,Restaurant,Credit Card,2026-02-21
+SW00105,demo_user_001,expense,203.37,Food,Meal or snacks,Restaurant,Debit Card,2026-02-22
+SW00106,demo_user_001,expense,351.71,Food,Meal or snacks,Restaurant,Cash,2026-02-23
+SW00107,demo_user_001,expense,200.21,Transport,Local travel,Ride Service,Digital Wallet,2026-02-24
+SW00108,demo_user_001,expense,110.64,Transport,Local travel,Ride Service,Credit Card,2026-02-24
+SW00109,demo_user_001,expense,952.81,Education,Learning expense,Education Center,Cash,2026-02-24
+SW00110,demo_user_001,expense,182.05,Food,Meal or snacks,Restaurant,Debit Card,2026-02-25
+SW00111,demo_user_001,expense,598.54,Utilities,Utility bill,Utility Provider,Credit Card,2026-02-26
+SW00112,demo_user_001,expense,175.53,Food,Meal or snacks,Restaurant,Debit Card,2026-02-27
+SW00113,demo_user_001,expense,295.52,Food,Meal or snacks,Restaurant,Bank Transfer,2026-02-27
+SW00114,demo_user_001,expense,1851.41,Groceries,Household groceries,Grocery Store,Cash,2026-02-27
+SW00115,demo_user_001,expense,752.45,Other,Miscellaneous,Local Market,Debit Card,2026-02-28
+SW00116,demo_user_001,income,45540.0,Salary,Monthly salary,Employer,Bank Transfer,2026-03-01
+SW00117,demo_user_001,expense,151.75,Transport,Local travel,Ride Service,Digital Wallet,2026-03-03
+SW00118,demo_user_001,expense,182.41,Transport,Local travel,Ride Service,Digital Wallet,2026-03-03
+SW00119,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-03-04
+SW00120,demo_user_001,expense,683.57,Groceries,Household groceries,Grocery Store,Debit Card,2026-03-05
+SW00121,demo_user_001,expense,791.81,Shopping,Shopping,Retail Store,Debit Card,2026-03-07
+SW00122,demo_user_001,expense,1045.18,Food,Meal or snacks,Restaurant,Cash,2026-03-08
+SW00123,demo_user_001,expense,243.5,Transport,Local travel,Ride Service,Cash,2026-03-08
+SW00124,demo_user_001,expense,1171.43,Entertainment,Leisure,Entertainment Venue,Cash,2026-03-08
+SW00125,demo_user_001,expense,1454.6,Groceries,Household groceries,Grocery Store,Cash,2026-03-10
+SW00126,demo_user_001,expense,731.68,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-03-10
+SW00127,demo_user_001,expense,594.67,Food,Meal or snacks,Restaurant,Digital Wallet,2026-03-13
+SW00128,demo_user_001,expense,121.79,Transport,Local travel,Ride Service,Bank Transfer,2026-03-13
+SW00129,demo_user_001,expense,725.17,Food,Meal or snacks,Restaurant,Credit Card,2026-03-14
+SW00130,demo_user_001,expense,165.04,Transport,Local travel,Ride Service,Cash,2026-03-14
+SW00131,demo_user_001,expense,2356.62,Utilities,Utility bill,Utility Provider,Credit Card,2026-03-14
+SW00132,demo_user_001,expense,1444.94,Groceries,Household groceries,Grocery Store,Debit Card,2026-03-15
+SW00133,demo_user_001,expense,241.84,Transport,Local travel,Ride Service,Digital Wallet,2026-03-16
+SW00134,demo_user_001,expense,623.18,Food,Meal or snacks,Restaurant,Bank Transfer,2026-03-17
+SW00135,demo_user_001,expense,709.81,Food,Meal or snacks,Restaurant,Debit Card,2026-03-17
+SW00136,demo_user_001,expense,393.8,Other,Miscellaneous,Local Market,Credit Card,2026-03-17
+SW00137,demo_user_001,expense,209.02,Transport,Local travel,Ride Service,Digital Wallet,2026-03-18
+SW00138,demo_user_001,expense,863.24,Education,Learning expense,Education Center,Debit Card,2026-03-18
+SW00139,demo_user_001,expense,1325.44,Groceries,Household groceries,Grocery Store,Credit Card,2026-03-19
+SW00140,demo_user_001,expense,125.35,Transport,Local travel,Ride Service,Bank Transfer,2026-03-22
+SW00141,demo_user_001,expense,208.55,Transport,Local travel,Ride Service,Digital Wallet,2026-03-22
+SW00142,demo_user_001,expense,353.11,Other,Miscellaneous,Local Market,Credit Card,2026-03-22
+SW00143,demo_user_001,expense,168.85,Transport,Local travel,Ride Service,Cash,2026-03-23
+SW00144,demo_user_001,expense,854.12,Shopping,Shopping,Retail Store,Bank Transfer,2026-03-25
+SW00145,demo_user_001,expense,174.1,Transport,Local travel,Ride Service,Credit Card,2026-03-28
+SW00146,demo_user_001,expense,1863.18,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-03-29
+SW00147,demo_user_001,expense,824.67,Shopping,Shopping,Retail Store,Digital Wallet,2026-03-30
+SW00148,demo_user_001,expense,875.78,Health,Health expense,Health Store,Bank Transfer,2026-03-31
+SW00149,demo_user_001,income,45720.0,Salary,Monthly salary,Employer,Bank Transfer,2026-04-01
+SW00150,demo_user_001,expense,403.91,Other,Miscellaneous,Local Market,Cash,2026-04-02
+SW00151,demo_user_001,expense,1544.02,Groceries,Household groceries,Grocery Store,Credit Card,2026-04-03
+SW00152,demo_user_001,expense,395.57,Shopping,Shopping,Retail Store,Credit Card,2026-04-03
+SW00153,demo_user_001,expense,234.7,Food,Meal or snacks,Restaurant,Cash,2026-04-04
+SW00154,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-04-05
+SW00155,demo_user_001,expense,1958.19,Shopping,Shopping,Retail Store,Bank Transfer,2026-04-06
+SW00156,demo_user_001,expense,508.09,Transport,Local travel,Ride Service,Bank Transfer,2026-04-08
+SW00157,demo_user_001,expense,477.36,Food,Meal or snacks,Restaurant,Cash,2026-04-09
+SW00158,demo_user_001,expense,736.75,Education,Learning expense,Education Center,Cash,2026-04-09
+SW00159,demo_user_001,expense,789.66,Shopping,Shopping,Retail Store,Credit Card,2026-04-11
+SW00160,demo_user_001,expense,407.24,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-04-11
+SW00161,demo_user_001,expense,2780.09,Utilities,Utility bill,Utility Provider,Credit Card,2026-04-13
+SW00162,demo_user_001,expense,441.54,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-04-13
+SW00163,demo_user_001,expense,205.5,Other,Miscellaneous,Local Market,Bank Transfer,2026-04-13
+SW00164,demo_user_001,expense,245.37,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-14
+SW00165,demo_user_001,expense,203.79,Other,Miscellaneous,Local Market,Credit Card,2026-04-16
+SW00166,demo_user_001,expense,335.46,Food,Meal or snacks,Restaurant,Credit Card,2026-04-17
+SW00167,demo_user_001,expense,2043.34,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-04-17
+SW00168,demo_user_001,expense,657.38,Transport,Local travel,Ride Service,Cash,2026-04-19
+SW00169,demo_user_001,expense,306.04,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-20
+SW00170,demo_user_001,expense,233.44,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-04-20
+SW00171,demo_user_001,expense,405.12,Food,Meal or snacks,Restaurant,Debit Card,2026-04-22
+SW00172,demo_user_001,expense,356.68,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-23
+SW00173,demo_user_001,expense,526.91,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-04-23
+SW00174,demo_user_001,expense,223.38,Food,Meal or snacks,Restaurant,Credit Card,2026-04-24
+SW00175,demo_user_001,expense,2246.01,Groceries,Household groceries,Grocery Store,Debit Card,2026-04-25
+SW00176,demo_user_001,expense,1143.69,Transport,Local travel,Ride Service,Digital Wallet,2026-04-26
+SW00177,demo_user_001,expense,353.1,Food,Meal or snacks,Restaurant,Debit Card,2026-04-27
+SW00178,demo_user_001,expense,422.02,Education,Learning expense,Education Center,Digital Wallet,2026-04-27
+SW00179,demo_user_001,expense,1118.83,Health,Health expense,Health Store,Bank Transfer,2026-04-28
+SW00180,demo_user_001,expense,210.67,Food,Meal or snacks,Restaurant,Digital Wallet,2026-04-29
+SW00181,demo_user_001,expense,306.78,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-04-29
+SW00182,demo_user_001,expense,202.19,Other,Miscellaneous,Local Market,Digital Wallet,2026-04-29
+SW00183,demo_user_001,expense,1231.13,Food,Meal or snacks,Restaurant,Credit Card,2026-04-29
+SW00184,demo_user_001,expense,222.4,Food,Meal or snacks,Restaurant,Debit Card,2026-04-30
+SW00185,demo_user_001,expense,176.05,Food,Meal or snacks,Restaurant,Cash,2026-04-30
+SW00186,demo_user_001,income,45900.0,Salary,Monthly salary,Employer,Bank Transfer,2026-05-01
+SW00187,demo_user_001,expense,2475.74,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-05-01
+SW00188,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-05-02
+SW00189,demo_user_001,expense,2562.36,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-05-03
+SW00190,demo_user_001,expense,126.07,Transport,Local travel,Ride Service,Bank Transfer,2026-05-03
+SW00191,demo_user_001,expense,241.58,Transport,Local travel,Ride Service,Credit Card,2026-05-04
+SW00192,demo_user_001,expense,323.17,Transport,Local travel,Ride Service,Bank Transfer,2026-05-05
+SW00193,demo_user_001,expense,605.78,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-05-06
+SW00194,demo_user_001,expense,444.67,Food,Meal or snacks,Restaurant,Digital Wallet,2026-05-08
+SW00195,demo_user_001,expense,5677.56,Shopping,Shopping,Retail Store,Credit Card,2026-05-09
+SW00196,demo_user_001,expense,227.53,Food,Meal or snacks,Restaurant,Credit Card,2026-05-11
+SW00197,demo_user_001,expense,339.87,Food,Meal or snacks,Restaurant,Cash,2026-05-13
+SW00198,demo_user_001,expense,1029.37,Education,Learning expense,Education Center,Bank Transfer,2026-05-14
+SW00199,demo_user_001,expense,358.33,Food,Meal or snacks,Restaurant,Credit Card,2026-05-15
+SW00200,demo_user_001,expense,866.66,Other,Miscellaneous,Local Market,Debit Card,2026-05-15
+SW00201,demo_user_001,expense,251.42,Food,Meal or snacks,Restaurant,Bank Transfer,2026-05-17
+SW00202,demo_user_001,expense,191.72,Transport,Local travel,Ride Service,Digital Wallet,2026-05-17
+SW00203,demo_user_001,expense,334.37,Food,Meal or snacks,Restaurant,Debit Card,2026-05-18
+SW00204,demo_user_001,expense,1028.02,Shopping,Shopping,Retail Store,Cash,2026-05-18
+SW00205,demo_user_001,expense,535.72,Shopping,Shopping,Retail Store,Bank Transfer,2026-05-18
+SW00206,demo_user_001,expense,458.18,Food,Meal or snacks,Restaurant,Digital Wallet,2026-05-19
+SW00207,demo_user_001,expense,208.58,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-05-20
+SW00208,demo_user_001,expense,1401.7,Utilities,Utility bill,Utility Provider,Credit Card,2026-05-21
+SW00209,demo_user_001,expense,370.9,Transport,Local travel,Ride Service,Digital Wallet,2026-05-23
+SW00210,demo_user_001,expense,1185.85,Health,Health expense,Health Store,Debit Card,2026-05-23
+SW00211,demo_user_001,expense,364.21,Food,Meal or snacks,Restaurant,Debit Card,2026-05-27
+SW00212,demo_user_001,expense,1280.33,Utilities,Utility bill,Utility Provider,Credit Card,2026-05-27
+SW00213,demo_user_001,expense,325.23,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-05-27
+SW00214,demo_user_001,expense,515.98,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-05-27
+SW00215,demo_user_001,expense,466.55,Food,Meal or snacks,Restaurant,Digital Wallet,2026-05-29
+SW00216,demo_user_001,expense,402.71,Transport,Local travel,Ride Service,Credit Card,2026-05-29
+SW00217,demo_user_001,expense,960.74,Shopping,Shopping,Retail Store,Credit Card,2026-05-29
+SW00218,demo_user_001,expense,104.68,Transport,Local travel,Ride Service,Cash,2026-05-31
+SW00219,demo_user_001,income,46080.0,Salary,Monthly salary,Employer,Bank Transfer,2026-06-01
+SW00220,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-06-01
+SW00221,demo_user_001,expense,1070.57,Health,Health expense,Health Store,Credit Card,2026-06-01
+SW00222,demo_user_001,expense,139.68,Food,Meal or snacks,Restaurant,Cash,2026-06-02
+SW00223,demo_user_001,expense,2232.2,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-06-02
+SW00224,demo_user_001,expense,134.76,Food,Meal or snacks,Restaurant,Cash,2026-06-03
+SW00225,demo_user_001,expense,147.13,Food,Meal or snacks,Restaurant,Bank Transfer,2026-06-04
+SW00226,demo_user_001,expense,1561.83,Groceries,Household groceries,Grocery Store,Debit Card,2026-06-04
+SW00227,demo_user_001,expense,592.0,Groceries,Household groceries,Grocery Store,Credit Card,2026-06-04
+SW00228,demo_user_001,expense,157.7,Transport,Local travel,Ride Service,Digital Wallet,2026-06-04
+SW00229,demo_user_001,expense,360.06,Transport,Local travel,Ride Service,Digital Wallet,2026-06-04
+SW00230,demo_user_001,expense,978.29,Education,Learning expense,Education Center,Debit Card,2026-06-05
+SW00231,demo_user_001,expense,118.18,Food,Meal or snacks,Restaurant,Bank Transfer,2026-06-06
+SW00232,demo_user_001,expense,344.0,Other,Miscellaneous,Local Market,Debit Card,2026-06-06
+SW00233,demo_user_001,expense,100.22,Food,Meal or snacks,Restaurant,Debit Card,2026-06-07
+SW00234,demo_user_001,expense,887.34,Groceries,Household groceries,Grocery Store,Cash,2026-06-07
+SW00235,demo_user_001,expense,62.24,Food,Meal or snacks,Restaurant,Credit Card,2026-06-08
+SW00236,demo_user_001,expense,236.75,Food,Meal or snacks,Restaurant,Debit Card,2026-06-08
+SW00237,demo_user_001,expense,150.14,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-08
+SW00238,demo_user_001,expense,86.03,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-09
+SW00239,demo_user_001,expense,60.09,Food,Meal or snacks,Restaurant,Cash,2026-06-09
+SW00240,demo_user_001,expense,543.34,Shopping,Shopping,Retail Store,Credit Card,2026-06-11
+SW00241,demo_user_001,expense,337.55,Transport,Local travel,Ride Service,Bank Transfer,2026-06-14
+SW00242,demo_user_001,expense,1102.94,Utilities,Utility bill,Utility Provider,Cash,2026-06-14
+SW00243,demo_user_001,expense,247.6,Food,Meal or snacks,Restaurant,Cash,2026-06-15
+SW00244,demo_user_001,expense,352.3,Food,Meal or snacks,Restaurant,Cash,2026-06-15
+SW00245,demo_user_001,expense,181.96,Food,Meal or snacks,Restaurant,Credit Card,2026-06-15
+SW00246,demo_user_001,expense,238.2,Transport,Local travel,Ride Service,Cash,2026-06-15
+SW00247,demo_user_001,expense,242.71,Food,Meal or snacks,Restaurant,Debit Card,2026-06-16
+SW00248,demo_user_001,expense,262.54,Transport,Local travel,Ride Service,Debit Card,2026-06-16
+SW00249,demo_user_001,expense,180.69,Transport,Local travel,Ride Service,Digital Wallet,2026-06-17
+SW00250,demo_user_001,expense,1410.9,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-06-19
+SW00251,demo_user_001,expense,116.6,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-20
+SW00252,demo_user_001,expense,134.97,Other,Miscellaneous,Local Market,Cash,2026-06-21
+SW00253,demo_user_001,expense,200.67,Food,Meal or snacks,Restaurant,Debit Card,2026-06-23
+SW00254,demo_user_001,expense,931.47,Groceries,Household groceries,Grocery Store,Cash,2026-06-23
+SW00255,demo_user_001,expense,548.93,Groceries,Household groceries,Grocery Store,Cash,2026-06-24
+SW00256,demo_user_001,expense,1608.91,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-06-24
+SW00257,demo_user_001,expense,278.36,Other,Miscellaneous,Local Market,Bank Transfer,2026-06-26
+SW00258,demo_user_001,expense,153.25,Food,Meal or snacks,Restaurant,Debit Card,2026-06-27
+SW00259,demo_user_001,expense,786.76,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-06-27
+SW00260,demo_user_001,expense,1249.55,Shopping,Shopping,Retail Store,Bank Transfer,2026-06-28
+SW00261,demo_user_001,expense,102.05,Food,Meal or snacks,Restaurant,Cash,2026-06-29
+SW00262,demo_user_001,expense,1108.36,Groceries,Household groceries,Grocery Store,Credit Card,2026-06-29
+SW00263,demo_user_001,expense,203.01,Transport,Local travel,Ride Service,Cash,2026-06-29
+SW00264,demo_user_001,expense,214.8,Transport,Local travel,Ride Service,Bank Transfer,2026-06-29
+SW00265,demo_user_001,income,46260.0,Salary,Monthly salary,Employer,Bank Transfer,2026-07-01
+SW00266,demo_user_001,expense,270.64,Transport,Local travel,Ride Service,Bank Transfer,2026-07-01
+SW00267,demo_user_001,expense,937.8,Utilities,Utility bill,Utility Provider,Credit Card,2026-07-01
+SW00268,demo_user_001,expense,1542.43,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-07-01
+SW00269,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-07-02
+SW00270,demo_user_001,expense,436.9,Food,Meal or snacks,Restaurant,Credit Card,2026-07-06
+SW00271,demo_user_001,expense,1152.14,Health,Health expense,Health Store,Bank Transfer,2026-07-06
+SW00272,demo_user_001,expense,180.89,Transport,Local travel,Ride Service,Bank Transfer,2026-07-07
+SW00273,demo_user_001,expense,238.7,Transport,Local travel,Ride Service,Credit Card,2026-07-08
+SW00274,demo_user_001,expense,373.36,Food,Meal or snacks,Restaurant,Cash,2026-07-09
+SW00275,demo_user_001,expense,213.41,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-09
+SW00276,demo_user_001,expense,216.5,Transport,Local travel,Ride Service,Bank Transfer,2026-07-09
+SW00277,demo_user_001,expense,1391.82,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-07-10
+SW00278,demo_user_001,expense,2676.97,Shopping,Shopping,Retail Store,Bank Transfer,2026-07-10
+SW00279,demo_user_001,expense,1071.24,Education,Learning expense,Education Center,Debit Card,2026-07-10
+SW00280,demo_user_001,expense,1442.08,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-07-13
+SW00281,demo_user_001,expense,267.63,Transport,Local travel,Ride Service,Debit Card,2026-07-13
+SW00282,demo_user_001,expense,235.85,Transport,Local travel,Ride Service,Digital Wallet,2026-07-15
+SW00283,demo_user_001,expense,321.4,Food,Meal or snacks,Restaurant,Debit Card,2026-07-17
+SW00284,demo_user_001,expense,144.35,Food,Meal or snacks,Restaurant,Bank Transfer,2026-07-19
+SW00285,demo_user_001,expense,415.03,Transport,Local travel,Ride Service,Cash,2026-07-19
+SW00286,demo_user_001,expense,201.33,Transport,Local travel,Ride Service,Bank Transfer,2026-07-20
+SW00287,demo_user_001,expense,1788.91,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-07-22
+SW00288,demo_user_001,expense,317.13,Food,Meal or snacks,Restaurant,Bank Transfer,2026-07-23
+SW00289,demo_user_001,expense,293.64,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-24
+SW00290,demo_user_001,expense,454.5,Food,Meal or snacks,Restaurant,Credit Card,2026-07-24
+SW00291,demo_user_001,expense,897.07,Groceries,Household groceries,Grocery Store,Credit Card,2026-07-26
+SW00292,demo_user_001,expense,1529.47,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-07-26
+SW00293,demo_user_001,expense,888.56,Other,Miscellaneous,Local Market,Debit Card,2026-07-27
+SW00294,demo_user_001,expense,318.51,Food,Meal or snacks,Restaurant,Cash,2026-07-28
+SW00295,demo_user_001,expense,242.53,Transport,Local travel,Ride Service,Credit Card,2026-07-28
+SW00296,demo_user_001,expense,459.69,Food,Meal or snacks,Restaurant,Bank Transfer,2026-07-29
+SW00297,demo_user_001,expense,350.56,Food,Meal or snacks,Restaurant,Credit Card,2026-07-29
+SW00298,demo_user_001,expense,244.78,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-30
+SW00299,demo_user_001,expense,757.34,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-07-30
+SW00300,demo_user_001,expense,169.47,Transport,Local travel,Ride Service,Cash,2026-07-30
+SW00301,demo_user_001,income,46440.0,Salary,Monthly salary,Employer,Bank Transfer,2026-08-01
+SW00302,demo_user_001,expense,173.75,Food,Meal or snacks,Restaurant,Debit Card,2026-08-01
+SW00303,demo_user_001,expense,270.41,Food,Meal or snacks,Restaurant,Debit Card,2026-08-02
+SW00304,demo_user_001,expense,739.31,Transport,Local travel,Ride Service,Digital Wallet,2026-08-02
+SW00305,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-08-04
+SW00306,demo_user_001,expense,1761.97,Groceries,Household groceries,Grocery Store,Credit Card,2026-08-06
+SW00307,demo_user_001,expense,1388.23,Shopping,Shopping,Retail Store,Bank Transfer,2026-08-06
+SW00308,demo_user_001,expense,1151.75,Education,Learning expense,Education Center,Digital Wallet,2026-08-06
+SW00309,demo_user_001,expense,193.24,Food,Meal or snacks,Restaurant,Bank Transfer,2026-08-09
+SW00310,demo_user_001,expense,295.73,Food,Meal or snacks,Restaurant,Credit Card,2026-08-09
+SW00311,demo_user_001,expense,1044.25,Transport,Local travel,Ride Service,Cash,2026-08-10
+SW00312,demo_user_001,expense,378.95,Transport,Local travel,Ride Service,Digital Wallet,2026-08-12
+SW00313,demo_user_001,expense,172.52,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-13
+SW00314,demo_user_001,expense,287.76,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-08-14
+SW00315,demo_user_001,expense,2125.26,Groceries,Household groceries,Grocery Store,Cash,2026-08-15
+SW00316,demo_user_001,expense,302.24,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-16
+SW00317,demo_user_001,expense,328.02,Food,Meal or snacks,Restaurant,Cash,2026-08-18
+SW00318,demo_user_001,expense,215.71,Food,Meal or snacks,Restaurant,Credit Card,2026-08-18
+SW00319,demo_user_001,expense,121.4,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-18
+SW00320,demo_user_001,expense,184.64,Food,Meal or snacks,Restaurant,Bank Transfer,2026-08-19
+SW00321,demo_user_001,expense,469.34,Other,Miscellaneous,Local Market,Cash,2026-08-19
+SW00322,demo_user_001,expense,353.5,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-08-20
+SW00323,demo_user_001,expense,88.89,Food,Meal or snacks,Restaurant,Debit Card,2026-08-21
+SW00324,demo_user_001,expense,1172.36,Health,Health expense,Health Store,Digital Wallet,2026-08-21
+SW00325,demo_user_001,expense,347.59,Other,Miscellaneous,Local Market,Cash,2026-08-21
+SW00326,demo_user_001,expense,337.68,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-23
+SW00327,demo_user_001,expense,79.69,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-23
+SW00328,demo_user_001,expense,221.45,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-24
+SW00329,demo_user_001,expense,843.71,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-08-24
+SW00330,demo_user_001,expense,213.12,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-26
+SW00331,demo_user_001,expense,347.31,Food,Meal or snacks,Restaurant,Cash,2026-08-26
+SW00332,demo_user_001,expense,563.63,Utilities,Utility bill,Utility Provider,Cash,2026-08-26
+SW00333,demo_user_001,expense,394.55,Transport,Local travel,Ride Service,Credit Card,2026-08-27
+SW00334,demo_user_001,expense,1110.46,Utilities,Utility bill,Utility Provider,Cash,2026-08-27
+SW00335,demo_user_001,expense,2378.51,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-08-28
+SW00336,demo_user_001,expense,437.71,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-08-29
+SW00337,demo_user_001,expense,495.82,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-08-29
+SW00338,demo_user_001,expense,1311.7,Shopping,Shopping,Retail Store,Bank Transfer,2026-08-31
+SW00339,demo_user_001,income,46620.0,Salary,Monthly salary,Employer,Bank Transfer,2026-09-01
+SW00340,demo_user_001,expense,218.1,Food,Meal or snacks,Restaurant,Bank Transfer,2026-09-02
+SW00341,demo_user_001,expense,444.46,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-09-02
+SW00342,demo_user_001,expense,242.68,Food,Meal or snacks,Restaurant,Bank Transfer,2026-09-03
+SW00343,demo_user_001,expense,368.67,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-09-03
+SW00344,demo_user_001,expense,113.54,Food,Meal or snacks,Restaurant,Credit Card,2026-09-04
+SW00345,demo_user_001,expense,270.62,Transport,Local travel,Ride Service,Bank Transfer,2026-09-04
+SW00346,demo_user_001,expense,209.3,Transport,Local travel,Ride Service,Bank Transfer,2026-09-04
+SW00347,demo_user_001,expense,313.68,Shopping,Shopping,Retail Store,Credit Card,2026-09-04
+SW00348,demo_user_001,expense,220.88,Other,Miscellaneous,Local Market,Credit Card,2026-09-04
+SW00349,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-09-05
+SW00350,demo_user_001,expense,217.55,Food,Meal or snacks,Restaurant,Credit Card,2026-09-05
+SW00351,demo_user_001,expense,2759.92,Groceries,Household groceries,Grocery Store,Cash,2026-09-05
+SW00352,demo_user_001,expense,486.81,Utilities,Utility bill,Utility Provider,Cash,2026-09-05
+SW00353,demo_user_001,expense,279.61,Transport,Local travel,Ride Service,Debit Card,2026-09-06
+SW00354,demo_user_001,expense,170.44,Food,Meal or snacks,Restaurant,Credit Card,2026-09-07
+SW00355,demo_user_001,expense,1392.29,Groceries,Household groceries,Grocery Store,Cash,2026-09-07
+SW00356,demo_user_001,expense,680.98,Entertainment,Leisure,Entertainment Venue,Cash,2026-09-09
+SW00357,demo_user_001,expense,663.19,Shopping,Shopping,Retail Store,Digital Wallet,2026-09-10
+SW00358,demo_user_001,expense,297.64,Education,Learning expense,Education Center,Credit Card,2026-09-10
+SW00359,demo_user_001,expense,1892.39,Groceries,Household groceries,Grocery Store,Debit Card,2026-09-11
+SW00360,demo_user_001,expense,308.93,Transport,Local travel,Ride Service,Bank Transfer,2026-09-11
+SW00361,demo_user_001,expense,322.18,Utilities,Utility bill,Utility Provider,Cash,2026-09-11
+SW00362,demo_user_001,expense,459.41,Other,Miscellaneous,Local Market,Credit Card,2026-09-12
+SW00363,demo_user_001,expense,264.79,Other,Miscellaneous,Local Market,Cash,2026-09-12
+SW00364,demo_user_001,expense,609.51,Shopping,Shopping,Retail Store,Debit Card,2026-09-13
+SW00365,demo_user_001,expense,226.75,Food,Meal or snacks,Restaurant,Debit Card,2026-09-14
+SW00366,demo_user_001,expense,323.23,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-14
+SW00367,demo_user_001,expense,330.5,Education,Learning expense,Education Center,Digital Wallet,2026-09-14
+SW00368,demo_user_001,expense,408.05,Food,Meal or snacks,Restaurant,Debit Card,2026-09-16
+SW00369,demo_user_001,expense,272.58,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-09-16
+SW00370,demo_user_001,expense,190.17,Transport,Local travel,Ride Service,Credit Card,2026-09-17
+SW00371,demo_user_001,expense,306.35,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-09-17
+SW00372,demo_user_001,expense,184.41,Food,Meal or snacks,Restaurant,Credit Card,2026-09-18
+SW00373,demo_user_001,expense,71.17,Food,Meal or snacks,Restaurant,Cash,2026-09-18
+SW00374,demo_user_001,expense,187.72,Food,Meal or snacks,Restaurant,Cash,2026-09-18
+SW00375,demo_user_001,expense,233.88,Food,Meal or snacks,Restaurant,Cash,2026-09-19
+SW00376,demo_user_001,expense,314.45,Transport,Local travel,Ride Service,Bank Transfer,2026-09-19
+SW00377,demo_user_001,expense,262.45,Transport,Local travel,Ride Service,Bank Transfer,2026-09-19
+SW00378,demo_user_001,expense,925.57,Health,Health expense,Health Store,Debit Card,2026-09-19
+SW00379,demo_user_001,expense,193.85,Utilities,Utility bill,Utility Provider,Cash,2026-09-20
+SW00380,demo_user_001,expense,260.25,Transport,Local travel,Ride Service,Cash,2026-09-21
+SW00381,demo_user_001,expense,319.25,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-22
+SW00382,demo_user_001,expense,92.77,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-22
+SW00383,demo_user_001,expense,136.05,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-24
+SW00384,demo_user_001,expense,411.94,Education,Learning expense,Education Center,Cash,2026-09-24
+SW00385,demo_user_001,expense,885.74,Shopping,Shopping,Retail Store,Cash,2026-09-26
+SW00386,demo_user_001,expense,168.86,Food,Meal or snacks,Restaurant,Cash,2026-09-27
+SW00387,demo_user_001,expense,600.59,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-09-27
+SW00388,demo_user_001,expense,73.62,Food,Meal or snacks,Restaurant,Debit Card,2026-09-28
+SW00389,demo_user_001,expense,183.47,Utilities,Utility bill,Utility Provider,Cash,2026-09-28
+SW00390,demo_user_001,expense,510.51,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-09-28
+SW00391,demo_user_001,expense,126.63,Food,Meal or snacks,Restaurant,Cash,2026-09-29
+SW00392,demo_user_001,expense,276.94,Food,Meal or snacks,Restaurant,Debit Card,2026-09-29
+SW00393,demo_user_001,income,46800.0,Salary,Monthly salary,Employer,Bank Transfer,2026-10-01
+SW00394,demo_user_001,expense,384.83,Food,Meal or snacks,Restaurant,Credit Card,2026-10-01
+SW00395,demo_user_001,expense,403.03,Transport,Local travel,Ride Service,Credit Card,2026-10-01
+SW00396,demo_user_001,expense,1232.92,Groceries,Household groceries,Grocery Store,Credit Card,2026-10-02
+SW00397,demo_user_001,expense,472.02,Transport,Local travel,Ride Service,Bank Transfer,2026-10-02
+SW00398,demo_user_001,expense,361.32,Food,Meal or snacks,Restaurant,Credit Card,2026-10-03
+SW00399,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-10-04
+SW00400,demo_user_001,expense,793.49,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-10-06
+SW00401,demo_user_001,expense,255.87,Other,Miscellaneous,Local Market,Credit Card,2026-10-06
+SW00402,demo_user_001,expense,1029.7,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-10-07
+SW00403,demo_user_001,expense,327.6,Transport,Local travel,Ride Service,Bank Transfer,2026-10-07
+SW00404,demo_user_001,expense,1486.72,Health,Health expense,Health Store,Cash,2026-10-07
+SW00405,demo_user_001,expense,412.5,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-08
+SW00406,demo_user_001,expense,584.35,Shopping,Shopping,Retail Store,Credit Card,2026-10-09
+SW00407,demo_user_001,expense,783.36,Shopping,Shopping,Retail Store,Credit Card,2026-10-09
+SW00408,demo_user_001,expense,642.73,Food,Meal or snacks,Restaurant,Credit Card,2026-10-10
+SW00409,demo_user_001,expense,1468.26,Groceries,Household groceries,Grocery Store,Credit Card,2026-10-10
+SW00410,demo_user_001,expense,446.85,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-12
+SW00411,demo_user_001,expense,485.12,Transport,Local travel,Ride Service,Debit Card,2026-10-12
+SW00412,demo_user_001,expense,549.46,Groceries,Household groceries,Grocery Store,Credit Card,2026-10-13
+SW00413,demo_user_001,expense,205.77,Food,Meal or snacks,Restaurant,Cash,2026-10-14
+SW00414,demo_user_001,expense,457.95,Education,Learning expense,Education Center,Bank Transfer,2026-10-14
+SW00415,demo_user_001,expense,437.16,Food,Meal or snacks,Restaurant,Digital Wallet,2026-10-15
+SW00416,demo_user_001,expense,391.21,Food,Meal or snacks,Restaurant,Digital Wallet,2026-10-16
+SW00417,demo_user_001,expense,147.53,Other,Miscellaneous,Local Market,Digital Wallet,2026-10-17
+SW00418,demo_user_001,expense,542.12,Transport,Local travel,Ride Service,Debit Card,2026-10-18
+SW00419,demo_user_001,expense,364.01,Food,Meal or snacks,Restaurant,Credit Card,2026-10-20
+SW00420,demo_user_001,expense,234.7,Food,Meal or snacks,Restaurant,Debit Card,2026-10-20
+SW00421,demo_user_001,expense,1675.55,Utilities,Utility bill,Utility Provider,Debit Card,2026-10-20
+SW00422,demo_user_001,expense,1024.73,Utilities,Utility bill,Utility Provider,Credit Card,2026-10-22
+SW00423,demo_user_001,expense,335.89,Education,Learning expense,Education Center,Cash,2026-10-23
+SW00424,demo_user_001,expense,322.38,Other,Miscellaneous,Local Market,Cash,2026-10-23
+SW00425,demo_user_001,expense,269.83,Food,Meal or snacks,Restaurant,Debit Card,2026-10-24
+SW00426,demo_user_001,expense,412.55,Food,Meal or snacks,Restaurant,Debit Card,2026-10-25
+SW00427,demo_user_001,expense,1002.85,Shopping,Shopping,Retail Store,Debit Card,2026-10-25
+SW00428,demo_user_001,expense,250.34,Other,Miscellaneous,Local Market,Digital Wallet,2026-10-25
+SW00429,demo_user_001,expense,537.88,Transport,Local travel,Ride Service,Credit Card,2026-10-26
+SW00430,demo_user_001,expense,242.49,Food,Meal or snacks,Restaurant,Cash,2026-10-27
+SW00431,demo_user_001,expense,632.79,Utilities,Utility bill,Utility Provider,Credit Card,2026-10-27
+SW00432,demo_user_001,expense,2096.4,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-10-27
+SW00433,demo_user_001,expense,231.62,Food,Meal or snacks,Restaurant,Debit Card,2026-10-28
+SW00434,demo_user_001,expense,213.44,Food,Meal or snacks,Restaurant,Cash,2026-10-29
+SW00435,demo_user_001,expense,290.29,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-29
+SW00436,demo_user_001,expense,642.64,Shopping,Shopping,Retail Store,Digital Wallet,2026-10-29
+SW00437,demo_user_001,expense,1724.62,Food,Meal or snacks,Restaurant,Credit Card,2026-10-29
+SW00438,demo_user_001,expense,1787.97,Groceries,Household groceries,Grocery Store,Credit Card,2026-10-30
+SW00439,demo_user_001,expense,664.43,Education,Learning expense,Education Center,Cash,2026-10-30
+SW00440,demo_user_001,expense,221.24,Other,Miscellaneous,Local Market,Debit Card,2026-10-30
+SW00441,demo_user_001,expense,239.26,Food,Meal or snacks,Restaurant,Credit Card,2026-10-31
+SW00442,demo_user_001,expense,270.81,Transport,Local travel,Ride Service,Digital Wallet,2026-10-31
+SW00443,demo_user_001,income,46980.0,Salary,Monthly salary,Employer,Bank Transfer,2026-11-01
+SW00444,demo_user_001,expense,883.6,Groceries,Household groceries,Grocery Store,Cash,2026-11-01
+SW00445,demo_user_001,expense,12000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-11-02
+SW00446,demo_user_001,expense,1374.13,Groceries,Household groceries,Grocery Store,Cash,2026-11-02
+SW00447,demo_user_001,expense,215.39,Transport,Local travel,Ride Service,Debit Card,2026-11-02
+SW00448,demo_user_001,expense,744.38,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-11-03
+SW00449,demo_user_001,expense,108.76,Transport,Local travel,Ride Service,Credit Card,2026-11-05
+SW00450,demo_user_001,expense,707.85,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-11-05
+SW00451,demo_user_001,expense,202.88,Food,Meal or snacks,Restaurant,Bank Transfer,2026-11-07
+SW00452,demo_user_001,expense,345.82,Education,Learning expense,Education Center,Debit Card,2026-11-08
+SW00453,demo_user_001,expense,201.34,Food,Meal or snacks,Restaurant,Bank Transfer,2026-11-09
+SW00454,demo_user_001,expense,179.82,Transport,Local travel,Ride Service,Cash,2026-11-10
+SW00455,demo_user_001,expense,155.96,Transport,Local travel,Ride Service,Digital Wallet,2026-11-10
+SW00456,demo_user_001,expense,296.19,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-11
+SW00457,demo_user_001,expense,420.67,Food,Meal or snacks,Restaurant,Cash,2026-11-11
+SW00458,demo_user_001,expense,580.58,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-11-11
+SW00459,demo_user_001,expense,884.53,Groceries,Household groceries,Grocery Store,Credit Card,2026-11-12
+SW00460,demo_user_001,expense,347.41,Food,Meal or snacks,Restaurant,Debit Card,2026-11-13
+SW00461,demo_user_001,expense,481.23,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-13
+SW00462,demo_user_001,expense,519.79,Food,Meal or snacks,Restaurant,Bank Transfer,2026-11-14
+SW00463,demo_user_001,expense,190.57,Transport,Local travel,Ride Service,Debit Card,2026-11-14
+SW00464,demo_user_001,expense,261.77,Transport,Local travel,Ride Service,Debit Card,2026-11-14
+SW00465,demo_user_001,expense,331.76,Education,Learning expense,Education Center,Bank Transfer,2026-11-14
+SW00466,demo_user_001,expense,374.27,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-11-15
+SW00467,demo_user_001,expense,295.9,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-16
+SW00468,demo_user_001,expense,1358.21,Groceries,Household groceries,Grocery Store,Cash,2026-11-16
+SW00469,demo_user_001,expense,527.64,Utilities,Utility bill,Utility Provider,Debit Card,2026-11-16
+SW00470,demo_user_001,expense,5751.52,Health,Health expense,Health Store,Credit Card,2026-11-16
+SW00471,demo_user_001,expense,385.42,Food,Meal or snacks,Restaurant,Credit Card,2026-11-17
+SW00472,demo_user_001,expense,438.1,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-17
+SW00473,demo_user_001,expense,314.91,Transport,Local travel,Ride Service,Credit Card,2026-11-17
+SW00474,demo_user_001,expense,1185.59,Utilities,Utility bill,Utility Provider,Debit Card,2026-11-17
+SW00475,demo_user_001,expense,1076.88,Shopping,Shopping,Retail Store,Debit Card,2026-11-17
+SW00476,demo_user_001,expense,200.57,Transport,Local travel,Ride Service,Credit Card,2026-11-19
+SW00477,demo_user_001,expense,115.07,Transport,Local travel,Ride Service,Credit Card,2026-11-19
+SW00478,demo_user_001,expense,1318.17,Health,Health expense,Health Store,Bank Transfer,2026-11-20
+SW00479,demo_user_001,expense,1310.83,Utilities,Utility bill,Utility Provider,Credit Card,2026-11-21
+SW00480,demo_user_001,expense,567.52,Other,Miscellaneous,Local Market,Bank Transfer,2026-11-21
+SW00481,demo_user_001,expense,2315.11,Shopping,Shopping,Retail Store,Credit Card,2026-11-22
+SW00482,demo_user_001,expense,451.19,Food,Meal or snacks,Restaurant,Credit Card,2026-11-23
+SW00483,demo_user_001,expense,1569.96,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-11-23
+SW00484,demo_user_001,expense,143.67,Transport,Local travel,Ride Service,Cash,2026-11-23
+SW00485,demo_user_001,expense,259.39,Food,Meal or snacks,Restaurant,Credit Card,2026-11-24
+SW00486,demo_user_001,expense,582.53,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-24
+SW00487,demo_user_001,expense,239.87,Transport,Local travel,Ride Service,Debit Card,2026-11-25
+SW00488,demo_user_001,expense,501.46,Other,Miscellaneous,Local Market,Credit Card,2026-11-25
+SW00489,demo_user_001,expense,263.63,Transport,Local travel,Ride Service,Credit Card,2026-11-28
+SW00490,demo_user_001,expense,335.03,Education,Learning expense,Education Center,Bank Transfer,2026-11-28
+SW00491,demo_user_001,expense,962.59,Entertainment,Leisure,Entertainment Venue,Cash,2026-11-29
+SW00492,demo_user_001,expense,152.76,Transport,Local travel,Ride Service,Cash,2026-11-30
+SW00493,demo_user_002,income,80000.0,Salary,Monthly salary,Employer,Bank Transfer,2025-12-01
+SW00494,demo_user_002,expense,1908.94,Health,Health expense,Health Store,Cash,2025-12-01
+SW00495,demo_user_002,expense,3830.5,Groceries,Household groceries,Grocery Store,Credit Card,2025-12-02
+SW00496,demo_user_002,expense,275.85,Transport,Local travel,Ride Service,Cash,2025-12-02
+SW00497,demo_user_002,expense,1657.96,Utilities,Utility bill,Utility Provider,Bank Transfer,2025-12-04
+SW00498,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2025-12-05
+SW00499,demo_user_002,expense,409.69,Food,Meal or snacks,Restaurant,Credit Card,2025-12-05
+SW00500,demo_user_002,expense,1747.61,Shopping,Shopping,Retail Store,Credit Card,2025-12-05
+SW00501,demo_user_002,expense,226.25,Transport,Local travel,Ride Service,Credit Card,2025-12-06
+SW00502,demo_user_002,expense,467.8,Food,Meal or snacks,Restaurant,Credit Card,2025-12-07
+SW00503,demo_user_002,expense,2519.11,Groceries,Household groceries,Grocery Store,Bank Transfer,2025-12-07
+SW00504,demo_user_002,expense,372.05,Entertainment,Leisure,Entertainment Venue,Credit Card,2025-12-10
+SW00505,demo_user_002,expense,534.65,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2025-12-11
+SW00506,demo_user_002,expense,450.48,Entertainment,Leisure,Entertainment Venue,Cash,2025-12-13
+SW00507,demo_user_002,expense,520.86,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2025-12-14
+SW00508,demo_user_002,expense,257.38,Transport,Local travel,Ride Service,Credit Card,2025-12-15
+SW00509,demo_user_002,expense,985.62,Utilities,Utility bill,Utility Provider,Credit Card,2025-12-15
+SW00510,demo_user_002,expense,375.35,Transport,Local travel,Ride Service,Debit Card,2025-12-16
+SW00511,demo_user_002,expense,4876.03,Groceries,Household groceries,Grocery Store,Digital Wallet,2025-12-17
+SW00512,demo_user_002,expense,368.93,Transport,Local travel,Ride Service,Bank Transfer,2025-12-17
+SW00513,demo_user_002,expense,900.87,Food,Meal or snacks,Restaurant,Debit Card,2025-12-18
+SW00514,demo_user_002,expense,1207.41,Utilities,Utility bill,Utility Provider,Digital Wallet,2025-12-19
+SW00515,demo_user_002,expense,247.24,Transport,Local travel,Ride Service,Debit Card,2025-12-20
+SW00516,demo_user_002,expense,377.4,Transport,Local travel,Ride Service,Cash,2025-12-21
+SW00517,demo_user_002,expense,898.95,Food,Meal or snacks,Restaurant,Debit Card,2025-12-22
+SW00518,demo_user_002,expense,307.76,Transport,Local travel,Ride Service,Credit Card,2025-12-22
+SW00519,demo_user_002,expense,255.43,Transport,Local travel,Ride Service,Cash,2025-12-22
+SW00520,demo_user_002,expense,444.63,Entertainment,Leisure,Entertainment Venue,Cash,2025-12-22
+SW00521,demo_user_002,expense,1832.91,Shopping,Shopping,Retail Store,Digital Wallet,2025-12-24
+SW00522,demo_user_002,expense,418.67,Entertainment,Leisure,Entertainment Venue,Credit Card,2025-12-24
+SW00523,demo_user_002,expense,836.93,Utilities,Utility bill,Utility Provider,Debit Card,2025-12-25
+SW00524,demo_user_002,expense,1015.25,Food,Meal or snacks,Restaurant,Digital Wallet,2025-12-26
+SW00525,demo_user_002,expense,1767.24,Education,Learning expense,Education Center,Digital Wallet,2025-12-27
+SW00526,demo_user_002,expense,548.33,Food,Meal or snacks,Restaurant,Cash,2025-12-28
+SW00527,demo_user_002,expense,753.0,Food,Meal or snacks,Restaurant,Bank Transfer,2025-12-28
+SW00528,demo_user_002,expense,2815.81,Entertainment,Leisure,Entertainment Venue,Credit Card,2025-12-29
+SW00529,demo_user_002,expense,1008.87,Food,Meal or snacks,Restaurant,Debit Card,2025-12-30
+SW00530,demo_user_002,expense,163.63,Transport,Local travel,Ride Service,Credit Card,2025-12-30
+SW00531,demo_user_002,expense,1512.89,Other,Miscellaneous,Local Market,Debit Card,2025-12-31
+SW00532,demo_user_002,income,80320.0,Salary,Monthly salary,Employer,Bank Transfer,2026-01-01
+SW00533,demo_user_002,expense,244.64,Food,Meal or snacks,Restaurant,Cash,2026-01-01
+SW00534,demo_user_002,expense,651.01,Transport,Local travel,Ride Service,Credit Card,2026-01-01
+SW00535,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-01-02
+SW00536,demo_user_002,expense,1065.33,Utilities,Utility bill,Utility Provider,Cash,2026-01-02
+SW00537,demo_user_002,expense,889.36,Transport,Local travel,Ride Service,Digital Wallet,2026-01-03
+SW00538,demo_user_002,expense,411.62,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-06
+SW00539,demo_user_002,expense,398.41,Food,Meal or snacks,Restaurant,Debit Card,2026-01-06
+SW00540,demo_user_002,expense,1905.08,Groceries,Household groceries,Grocery Store,Debit Card,2026-01-06
+SW00541,demo_user_002,expense,673.26,Food,Meal or snacks,Restaurant,Debit Card,2026-01-07
+SW00542,demo_user_002,expense,326.66,Transport,Local travel,Ride Service,Digital Wallet,2026-01-07
+SW00543,demo_user_002,expense,444.91,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-09
+SW00544,demo_user_002,expense,12677.16,Health,Health expense,Health Store,Credit Card,2026-01-09
+SW00545,demo_user_002,expense,550.49,Food,Meal or snacks,Restaurant,Credit Card,2026-01-10
+SW00546,demo_user_002,expense,366.94,Food,Meal or snacks,Restaurant,Debit Card,2026-01-11
+SW00547,demo_user_002,expense,4536.25,Groceries,Household groceries,Grocery Store,Debit Card,2026-01-11
+SW00548,demo_user_002,expense,278.86,Food,Meal or snacks,Restaurant,Debit Card,2026-01-12
+SW00549,demo_user_002,expense,467.95,Food,Meal or snacks,Restaurant,Debit Card,2026-01-13
+SW00550,demo_user_002,expense,1641.37,Entertainment,Leisure,Entertainment Venue,Cash,2026-01-13
+SW00551,demo_user_002,expense,4487.1,Shopping,Shopping,Retail Store,Credit Card,2026-01-14
+SW00552,demo_user_002,expense,121.9,Food,Meal or snacks,Restaurant,Debit Card,2026-01-15
+SW00553,demo_user_002,expense,1306.47,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-01-16
+SW00554,demo_user_002,expense,764.64,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-17
+SW00555,demo_user_002,expense,1555.29,Groceries,Household groceries,Grocery Store,Cash,2026-01-17
+SW00556,demo_user_002,expense,1490.61,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-01-17
+SW00557,demo_user_002,expense,1825.79,Health,Health expense,Health Store,Credit Card,2026-01-18
+SW00558,demo_user_002,expense,1339.84,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-01-19
+SW00559,demo_user_002,expense,1501.2,Other,Miscellaneous,Local Market,Digital Wallet,2026-01-19
+SW00560,demo_user_002,expense,293.54,Food,Meal or snacks,Restaurant,Debit Card,2026-01-21
+SW00561,demo_user_002,expense,374.96,Food,Meal or snacks,Restaurant,Credit Card,2026-01-22
+SW00562,demo_user_002,expense,209.65,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-23
+SW00563,demo_user_002,expense,753.74,Transport,Local travel,Ride Service,Digital Wallet,2026-01-24
+SW00564,demo_user_002,expense,1053.44,Utilities,Utility bill,Utility Provider,Credit Card,2026-01-24
+SW00565,demo_user_002,expense,591.94,Utilities,Utility bill,Utility Provider,Credit Card,2026-01-25
+SW00566,demo_user_002,expense,401.61,Utilities,Utility bill,Utility Provider,Debit Card,2026-01-27
+SW00567,demo_user_002,expense,299.83,Transport,Local travel,Ride Service,Digital Wallet,2026-01-29
+SW00568,demo_user_002,expense,1848.86,Education,Learning expense,Education Center,Debit Card,2026-01-30
+SW00569,demo_user_002,expense,292.9,Food,Meal or snacks,Restaurant,Bank Transfer,2026-01-31
+SW00570,demo_user_002,expense,1157.93,Groceries,Household groceries,Grocery Store,Credit Card,2026-01-31
+SW00571,demo_user_002,expense,729.41,Transport,Local travel,Ride Service,Debit Card,2026-01-31
+SW00572,demo_user_002,income,80640.0,Salary,Monthly salary,Employer,Bank Transfer,2026-02-01
+SW00573,demo_user_002,expense,300.51,Other,Miscellaneous,Local Market,Cash,2026-02-01
+SW00574,demo_user_002,expense,397.65,Transport,Local travel,Ride Service,Bank Transfer,2026-02-02
+SW00575,demo_user_002,expense,633.72,Food,Meal or snacks,Restaurant,Credit Card,2026-02-03
+SW00576,demo_user_002,expense,409.17,Transport,Local travel,Ride Service,Digital Wallet,2026-02-03
+SW00577,demo_user_002,expense,628.27,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-02-03
+SW00578,demo_user_002,expense,337.15,Food,Meal or snacks,Restaurant,Cash,2026-02-04
+SW00579,demo_user_002,expense,1865.21,Health,Health expense,Health Store,Cash,2026-02-04
+SW00580,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-02-05
+SW00581,demo_user_002,expense,923.21,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-02-05
+SW00582,demo_user_002,expense,793.48,Utilities,Utility bill,Utility Provider,Cash,2026-02-06
+SW00583,demo_user_002,expense,931.1,Utilities,Utility bill,Utility Provider,Credit Card,2026-02-07
+SW00584,demo_user_002,expense,357.98,Food,Meal or snacks,Restaurant,Debit Card,2026-02-09
+SW00585,demo_user_002,expense,2357.11,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-02-09
+SW00586,demo_user_002,expense,2069.35,Education,Learning expense,Education Center,Cash,2026-02-09
+SW00587,demo_user_002,expense,3683.06,Groceries,Household groceries,Grocery Store,Credit Card,2026-02-10
+SW00588,demo_user_002,expense,982.33,Food,Meal or snacks,Restaurant,Credit Card,2026-02-13
+SW00589,demo_user_002,expense,520.19,Transport,Local travel,Ride Service,Credit Card,2026-02-13
+SW00590,demo_user_002,expense,443.63,Food,Meal or snacks,Restaurant,Digital Wallet,2026-02-14
+SW00591,demo_user_002,expense,284.59,Transport,Local travel,Ride Service,Bank Transfer,2026-02-15
+SW00592,demo_user_002,expense,400.22,Food,Meal or snacks,Restaurant,Cash,2026-02-16
+SW00593,demo_user_002,expense,518.15,Food,Meal or snacks,Restaurant,Cash,2026-02-17
+SW00594,demo_user_002,expense,505.71,Food,Meal or snacks,Restaurant,Digital Wallet,2026-02-17
+SW00595,demo_user_002,expense,334.31,Transport,Local travel,Ride Service,Bank Transfer,2026-02-17
+SW00596,demo_user_002,expense,611.01,Transport,Local travel,Ride Service,Credit Card,2026-02-17
+SW00597,demo_user_002,expense,1296.3,Utilities,Utility bill,Utility Provider,Credit Card,2026-02-17
+SW00598,demo_user_002,expense,460.73,Food,Meal or snacks,Restaurant,Credit Card,2026-02-18
+SW00599,demo_user_002,expense,427.29,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-02-18
+SW00600,demo_user_002,expense,4451.78,Groceries,Household groceries,Grocery Store,Credit Card,2026-02-20
+SW00601,demo_user_002,expense,483.19,Other,Miscellaneous,Local Market,Bank Transfer,2026-02-20
+SW00602,demo_user_002,expense,285.34,Food,Meal or snacks,Restaurant,Cash,2026-02-21
+SW00603,demo_user_002,expense,309.75,Food,Meal or snacks,Restaurant,Cash,2026-02-23
+SW00604,demo_user_002,expense,571.62,Transport,Local travel,Ride Service,Credit Card,2026-02-24
+SW00605,demo_user_002,expense,697.73,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-02-24
+SW00606,demo_user_002,expense,535.89,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-02-24
+SW00607,demo_user_002,expense,296.64,Food,Meal or snacks,Restaurant,Bank Transfer,2026-02-25
+SW00608,demo_user_002,expense,296.15,Food,Meal or snacks,Restaurant,Bank Transfer,2026-02-25
+SW00609,demo_user_002,expense,489.99,Transport,Local travel,Ride Service,Credit Card,2026-02-26
+SW00610,demo_user_002,expense,3721.03,Shopping,Shopping,Retail Store,Digital Wallet,2026-02-27
+SW00611,demo_user_002,expense,755.61,Entertainment,Leisure,Entertainment Venue,Cash,2026-02-27
+SW00612,demo_user_002,expense,832.85,Other,Miscellaneous,Local Market,Cash,2026-02-28
+SW00613,demo_user_002,income,80960.0,Salary,Monthly salary,Employer,Bank Transfer,2026-03-01
+SW00614,demo_user_002,expense,1913.56,Groceries,Household groceries,Grocery Store,Debit Card,2026-03-01
+SW00615,demo_user_002,expense,2603.17,Groceries,Household groceries,Grocery Store,Cash,2026-03-02
+SW00616,demo_user_002,expense,1542.24,Health,Health expense,Health Store,Cash,2026-03-02
+SW00617,demo_user_002,expense,494.67,Education,Learning expense,Education Center,Bank Transfer,2026-03-02
+SW00618,demo_user_002,expense,235.47,Transport,Local travel,Ride Service,Cash,2026-03-03
+SW00619,demo_user_002,expense,295.18,Transport,Local travel,Ride Service,Credit Card,2026-03-04
+SW00620,demo_user_002,expense,279.89,Transport,Local travel,Ride Service,Bank Transfer,2026-03-04
+SW00621,demo_user_002,expense,173.1,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-03-04
+SW00622,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-03-05
+SW00623,demo_user_002,expense,12572.08,Health,Health expense,Health Store,Credit Card,2026-03-05
+SW00624,demo_user_002,expense,209.24,Transport,Local travel,Ride Service,Cash,2026-03-07
+SW00625,demo_user_002,expense,2208.91,Shopping,Shopping,Retail Store,Cash,2026-03-07
+SW00626,demo_user_002,expense,1074.61,Food,Meal or snacks,Restaurant,Credit Card,2026-03-09
+SW00627,demo_user_002,expense,753.78,Education,Learning expense,Education Center,Credit Card,2026-03-09
+SW00628,demo_user_002,expense,619.02,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-03-11
+SW00629,demo_user_002,expense,1180.96,Food,Meal or snacks,Restaurant,Cash,2026-03-12
+SW00630,demo_user_002,expense,730.0,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-03-12
+SW00631,demo_user_002,expense,297.33,Other,Miscellaneous,Local Market,Bank Transfer,2026-03-12
+SW00632,demo_user_002,expense,1173.62,Food,Meal or snacks,Restaurant,Bank Transfer,2026-03-13
+SW00633,demo_user_002,expense,226.81,Other,Miscellaneous,Local Market,Digital Wallet,2026-03-18
+SW00634,demo_user_002,expense,159.28,Transport,Local travel,Ride Service,Bank Transfer,2026-03-19
+SW00635,demo_user_002,expense,2366.99,Shopping,Shopping,Retail Store,Digital Wallet,2026-03-19
+SW00636,demo_user_002,expense,375.11,Transport,Local travel,Ride Service,Bank Transfer,2026-03-20
+SW00637,demo_user_002,expense,954.5,Utilities,Utility bill,Utility Provider,Cash,2026-03-20
+SW00638,demo_user_002,expense,1051.5,Utilities,Utility bill,Utility Provider,Credit Card,2026-03-20
+SW00639,demo_user_002,expense,313.46,Other,Miscellaneous,Local Market,Credit Card,2026-03-20
+SW00640,demo_user_002,expense,910.17,Food,Meal or snacks,Restaurant,Cash,2026-03-21
+SW00641,demo_user_002,expense,597.27,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-03-21
+SW00642,demo_user_002,expense,890.02,Food,Meal or snacks,Restaurant,Bank Transfer,2026-03-22
+SW00643,demo_user_002,expense,335.49,Transport,Local travel,Ride Service,Cash,2026-03-22
+SW00644,demo_user_002,expense,140.62,Transport,Local travel,Ride Service,Bank Transfer,2026-03-23
+SW00645,demo_user_002,expense,326.08,Transport,Local travel,Ride Service,Bank Transfer,2026-03-23
+SW00646,demo_user_002,expense,686.34,Utilities,Utility bill,Utility Provider,Credit Card,2026-03-23
+SW00647,demo_user_002,expense,2245.3,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-03-24
+SW00648,demo_user_002,expense,367.42,Transport,Local travel,Ride Service,Credit Card,2026-03-24
+SW00649,demo_user_002,expense,195.95,Transport,Local travel,Ride Service,Digital Wallet,2026-03-24
+SW00650,demo_user_002,expense,368.27,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-03-24
+SW00651,demo_user_002,expense,1137.0,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-03-25
+SW00652,demo_user_002,expense,495.73,Transport,Local travel,Ride Service,Cash,2026-03-26
+SW00653,demo_user_002,expense,384.19,Entertainment,Leisure,Entertainment Venue,Cash,2026-03-26
+SW00654,demo_user_002,expense,761.2,Food,Meal or snacks,Restaurant,Cash,2026-03-28
+SW00655,demo_user_002,expense,220.17,Transport,Local travel,Ride Service,Cash,2026-03-28
+SW00656,demo_user_002,expense,371.52,Other,Miscellaneous,Local Market,Digital Wallet,2026-03-29
+SW00657,demo_user_002,expense,741.36,Education,Learning expense,Education Center,Debit Card,2026-03-30
+SW00658,demo_user_002,expense,858.32,Groceries,Household groceries,Grocery Store,Cash,2026-03-31
+SW00659,demo_user_002,income,81280.0,Salary,Monthly salary,Employer,Bank Transfer,2026-04-01
+SW00660,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-04-01
+SW00661,demo_user_002,expense,655.38,Transport,Local travel,Ride Service,Credit Card,2026-04-02
+SW00662,demo_user_002,expense,327.42,Other,Miscellaneous,Local Market,Cash,2026-04-02
+SW00663,demo_user_002,expense,303.75,Food,Meal or snacks,Restaurant,Credit Card,2026-04-03
+SW00664,demo_user_002,expense,5572.27,Groceries,Household groceries,Grocery Store,Cash,2026-04-03
+SW00665,demo_user_002,expense,126.27,Food,Meal or snacks,Restaurant,Debit Card,2026-04-05
+SW00666,demo_user_002,expense,433.85,Food,Meal or snacks,Restaurant,Cash,2026-04-05
+SW00667,demo_user_002,expense,479.44,Food,Meal or snacks,Restaurant,Credit Card,2026-04-08
+SW00668,demo_user_002,expense,341.47,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-10
+SW00669,demo_user_002,expense,607.43,Transport,Local travel,Ride Service,Digital Wallet,2026-04-10
+SW00670,demo_user_002,expense,1010.99,Transport,Local travel,Ride Service,Debit Card,2026-04-10
+SW00671,demo_user_002,expense,1309.89,Health,Health expense,Health Store,Digital Wallet,2026-04-10
+SW00672,demo_user_002,expense,3410.27,Utilities,Utility bill,Utility Provider,Credit Card,2026-04-11
+SW00673,demo_user_002,expense,1254.99,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-04-11
+SW00674,demo_user_002,expense,423.85,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-12
+SW00675,demo_user_002,expense,642.69,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-12
+SW00676,demo_user_002,expense,359.47,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-12
+SW00677,demo_user_002,expense,312.56,Food,Meal or snacks,Restaurant,Cash,2026-04-14
+SW00678,demo_user_002,expense,285.68,Food,Meal or snacks,Restaurant,Digital Wallet,2026-04-15
+SW00679,demo_user_002,expense,237.25,Food,Meal or snacks,Restaurant,Credit Card,2026-04-15
+SW00680,demo_user_002,expense,438.86,Transport,Local travel,Ride Service,Bank Transfer,2026-04-16
+SW00681,demo_user_002,expense,2035.35,Shopping,Shopping,Retail Store,Bank Transfer,2026-04-17
+SW00682,demo_user_002,expense,2113.59,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-04-18
+SW00683,demo_user_002,expense,522.13,Other,Miscellaneous,Local Market,Bank Transfer,2026-04-18
+SW00684,demo_user_002,expense,1832.13,Education,Learning expense,Education Center,Digital Wallet,2026-04-19
+SW00685,demo_user_002,expense,316.38,Food,Meal or snacks,Restaurant,Cash,2026-04-20
+SW00686,demo_user_002,expense,242.98,Food,Meal or snacks,Restaurant,Debit Card,2026-04-20
+SW00687,demo_user_002,expense,697.51,Other,Miscellaneous,Local Market,Digital Wallet,2026-04-20
+SW00688,demo_user_002,expense,393.6,Health,Health expense,Health Store,Bank Transfer,2026-04-21
+SW00689,demo_user_002,expense,226.18,Food,Meal or snacks,Restaurant,Cash,2026-04-22
+SW00690,demo_user_002,expense,452.79,Health,Health expense,Health Store,Credit Card,2026-04-23
+SW00691,demo_user_002,expense,274.18,Transport,Local travel,Ride Service,Credit Card,2026-04-24
+SW00692,demo_user_002,expense,345.97,Food,Meal or snacks,Restaurant,Credit Card,2026-04-25
+SW00693,demo_user_002,expense,1921.14,Shopping,Shopping,Retail Store,Bank Transfer,2026-04-25
+SW00694,demo_user_002,expense,884.73,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-04-25
+SW00695,demo_user_002,expense,5220.61,Groceries,Household groceries,Grocery Store,Debit Card,2026-04-26
+SW00696,demo_user_002,expense,375.33,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-28
+SW00697,demo_user_002,expense,690.35,Transport,Local travel,Ride Service,Bank Transfer,2026-04-28
+SW00698,demo_user_002,expense,1522.67,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-04-28
+SW00699,demo_user_002,income,81600.0,Salary,Monthly salary,Employer,Bank Transfer,2026-05-01
+SW00700,demo_user_002,expense,5078.0,Utilities,Utility bill,Utility Provider,Cash,2026-05-03
+SW00701,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-05-05
+SW00702,demo_user_002,expense,576.61,Shopping,Shopping,Retail Store,Debit Card,2026-05-05
+SW00703,demo_user_002,expense,858.7,Food,Meal or snacks,Restaurant,Digital Wallet,2026-05-06
+SW00704,demo_user_002,expense,2699.06,Groceries,Household groceries,Grocery Store,Debit Card,2026-05-06
+SW00705,demo_user_002,expense,585.36,Transport,Local travel,Ride Service,Debit Card,2026-05-06
+SW00706,demo_user_002,expense,286.85,Transport,Local travel,Ride Service,Credit Card,2026-05-06
+SW00707,demo_user_002,expense,989.79,Transport,Local travel,Ride Service,Cash,2026-05-07
+SW00708,demo_user_002,expense,603.83,Food,Meal or snacks,Restaurant,Digital Wallet,2026-05-08
+SW00709,demo_user_002,expense,653.75,Shopping,Shopping,Retail Store,Cash,2026-05-09
+SW00710,demo_user_002,expense,782.88,Shopping,Shopping,Retail Store,Credit Card,2026-05-11
+SW00711,demo_user_002,expense,1596.8,Other,Miscellaneous,Local Market,Credit Card,2026-05-11
+SW00712,demo_user_002,expense,496.13,Transport,Local travel,Ride Service,Bank Transfer,2026-05-12
+SW00713,demo_user_002,expense,499.74,Food,Meal or snacks,Restaurant,Cash,2026-05-13
+SW00714,demo_user_002,expense,2454.22,Groceries,Household groceries,Grocery Store,Credit Card,2026-05-13
+SW00715,demo_user_002,expense,1002.74,Food,Meal or snacks,Restaurant,Cash,2026-05-15
+SW00716,demo_user_002,expense,676.34,Shopping,Shopping,Retail Store,Debit Card,2026-05-16
+SW00717,demo_user_002,expense,1697.56,Education,Learning expense,Education Center,Cash,2026-05-16
+SW00718,demo_user_002,expense,1072.06,Food,Meal or snacks,Restaurant,Credit Card,2026-05-17
+SW00719,demo_user_002,expense,475.62,Health,Health expense,Health Store,Cash,2026-05-18
+SW00720,demo_user_002,expense,633.15,Shopping,Shopping,Retail Store,Credit Card,2026-05-21
+SW00721,demo_user_002,expense,668.1,Food,Meal or snacks,Restaurant,Debit Card,2026-05-22
+SW00722,demo_user_002,expense,3052.06,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-05-22
+SW00723,demo_user_002,expense,2334.43,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-05-23
+SW00724,demo_user_002,expense,2817.42,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-05-23
+SW00725,demo_user_002,expense,749.32,Transport,Local travel,Ride Service,Digital Wallet,2026-05-24
+SW00726,demo_user_002,expense,788.5,Shopping,Shopping,Retail Store,Digital Wallet,2026-05-24
+SW00727,demo_user_002,expense,3937.53,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-05-25
+SW00728,demo_user_002,expense,540.02,Transport,Local travel,Ride Service,Debit Card,2026-05-25
+SW00729,demo_user_002,expense,704.16,Food,Meal or snacks,Restaurant,Credit Card,2026-05-26
+SW00730,demo_user_002,expense,1367.2,Health,Health expense,Health Store,Bank Transfer,2026-05-27
+SW00731,demo_user_002,expense,865.43,Food,Meal or snacks,Restaurant,Debit Card,2026-05-28
+SW00732,demo_user_002,income,81920.0,Salary,Monthly salary,Employer,Bank Transfer,2026-06-01
+SW00733,demo_user_002,expense,353.6,Food,Meal or snacks,Restaurant,Cash,2026-06-03
+SW00734,demo_user_002,expense,1175.97,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-06-04
+SW00735,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-06-05
+SW00736,demo_user_002,expense,2870.76,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-06-05
+SW00737,demo_user_002,expense,573.42,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-09
+SW00738,demo_user_002,expense,524.08,Food,Meal or snacks,Restaurant,Credit Card,2026-06-09
+SW00739,demo_user_002,expense,600.58,Food,Meal or snacks,Restaurant,Debit Card,2026-06-10
+SW00740,demo_user_002,expense,1798.67,Groceries,Household groceries,Grocery Store,Debit Card,2026-06-10
+SW00741,demo_user_002,expense,538.92,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-12
+SW00742,demo_user_002,expense,458.1,Transport,Local travel,Ride Service,Cash,2026-06-12
+SW00743,demo_user_002,expense,394.55,Food,Meal or snacks,Restaurant,Bank Transfer,2026-06-13
+SW00744,demo_user_002,expense,653.58,Transport,Local travel,Ride Service,Bank Transfer,2026-06-13
+SW00745,demo_user_002,expense,508.2,Food,Meal or snacks,Restaurant,Bank Transfer,2026-06-14
+SW00746,demo_user_002,expense,2573.77,Entertainment,Leisure,Entertainment Venue,Cash,2026-06-15
+SW00747,demo_user_002,expense,1733.12,Utilities,Utility bill,Utility Provider,Cash,2026-06-16
+SW00748,demo_user_002,expense,368.25,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-17
+SW00749,demo_user_002,expense,911.22,Transport,Local travel,Ride Service,Debit Card,2026-06-17
+SW00750,demo_user_002,expense,3535.78,Shopping,Shopping,Retail Store,Debit Card,2026-06-17
+SW00751,demo_user_002,expense,332.08,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-18
+SW00752,demo_user_002,expense,205.36,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-19
+SW00753,demo_user_002,expense,1382.28,Utilities,Utility bill,Utility Provider,Credit Card,2026-06-19
+SW00754,demo_user_002,expense,1643.24,Other,Miscellaneous,Local Market,Cash,2026-06-20
+SW00755,demo_user_002,expense,352.44,Food,Meal or snacks,Restaurant,Credit Card,2026-06-22
+SW00756,demo_user_002,expense,758.09,Transport,Local travel,Ride Service,Bank Transfer,2026-06-22
+SW00757,demo_user_002,expense,1488.75,Health,Health expense,Health Store,Digital Wallet,2026-06-22
+SW00758,demo_user_002,expense,225.18,Food,Meal or snacks,Restaurant,Cash,2026-06-23
+SW00759,demo_user_002,expense,622.46,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-23
+SW00760,demo_user_002,expense,559.3,Food,Meal or snacks,Restaurant,Debit Card,2026-06-27
+SW00761,demo_user_002,expense,2199.85,Groceries,Household groceries,Grocery Store,Cash,2026-06-27
+SW00762,demo_user_002,expense,1273.96,Transport,Local travel,Ride Service,Digital Wallet,2026-06-27
+SW00763,demo_user_002,expense,1951.22,Utilities,Utility bill,Utility Provider,Credit Card,2026-06-27
+SW00764,demo_user_002,expense,1637.0,Shopping,Shopping,Retail Store,Cash,2026-06-27
+SW00765,demo_user_002,expense,1481.29,Groceries,Household groceries,Grocery Store,Credit Card,2026-06-28
+SW00766,demo_user_002,expense,685.13,Health,Health expense,Health Store,Cash,2026-06-28
+SW00767,demo_user_002,expense,1462.63,Education,Learning expense,Education Center,Digital Wallet,2026-06-30
+SW00768,demo_user_002,income,82240.0,Salary,Monthly salary,Employer,Bank Transfer,2026-07-01
+SW00769,demo_user_002,expense,294.23,Transport,Local travel,Ride Service,Digital Wallet,2026-07-02
+SW00770,demo_user_002,expense,729.13,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-04
+SW00771,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-07-05
+SW00772,demo_user_002,expense,1322.71,Shopping,Shopping,Retail Store,Cash,2026-07-05
+SW00773,demo_user_002,expense,800.06,Food,Meal or snacks,Restaurant,Bank Transfer,2026-07-06
+SW00774,demo_user_002,expense,245.18,Other,Miscellaneous,Local Market,Debit Card,2026-07-06
+SW00775,demo_user_002,expense,1450.67,Groceries,Household groceries,Grocery Store,Cash,2026-07-07
+SW00776,demo_user_002,expense,1272.23,Shopping,Shopping,Retail Store,Bank Transfer,2026-07-07
+SW00777,demo_user_002,expense,376.39,Transport,Local travel,Ride Service,Digital Wallet,2026-07-08
+SW00778,demo_user_002,expense,329.14,Transport,Local travel,Ride Service,Digital Wallet,2026-07-08
+SW00779,demo_user_002,expense,366.94,Other,Miscellaneous,Local Market,Credit Card,2026-07-08
+SW00780,demo_user_002,expense,407.27,Transport,Local travel,Ride Service,Digital Wallet,2026-07-09
+SW00781,demo_user_002,expense,812.62,Shopping,Shopping,Retail Store,Debit Card,2026-07-09
+SW00782,demo_user_002,expense,331.12,Other,Miscellaneous,Local Market,Digital Wallet,2026-07-10
+SW00783,demo_user_002,expense,510.31,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-07-11
+SW00784,demo_user_002,expense,227.62,Transport,Local travel,Ride Service,Credit Card,2026-07-12
+SW00785,demo_user_002,expense,679.16,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-15
+SW00786,demo_user_002,expense,2526.58,Groceries,Household groceries,Grocery Store,Cash,2026-07-15
+SW00787,demo_user_002,expense,1294.49,Food,Meal or snacks,Restaurant,Bank Transfer,2026-07-16
+SW00788,demo_user_002,expense,3359.82,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-07-18
+SW00789,demo_user_002,expense,387.93,Transport,Local travel,Ride Service,Cash,2026-07-19
+SW00790,demo_user_002,expense,732.75,Entertainment,Leisure,Entertainment Venue,Cash,2026-07-19
+SW00791,demo_user_002,expense,305.36,Transport,Local travel,Ride Service,Credit Card,2026-07-20
+SW00792,demo_user_002,expense,1086.99,Shopping,Shopping,Retail Store,Debit Card,2026-07-20
+SW00793,demo_user_002,expense,895.64,Food,Meal or snacks,Restaurant,Cash,2026-07-21
+SW00794,demo_user_002,expense,751.54,Food,Meal or snacks,Restaurant,Cash,2026-07-21
+SW00795,demo_user_002,expense,2002.16,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-07-21
+SW00796,demo_user_002,expense,282.39,Other,Miscellaneous,Local Market,Credit Card,2026-07-21
+SW00797,demo_user_002,expense,104.33,Transport,Local travel,Ride Service,Cash,2026-07-22
+SW00798,demo_user_002,expense,274.92,Transport,Local travel,Ride Service,Debit Card,2026-07-25
+SW00799,demo_user_002,expense,2036.71,Health,Health expense,Health Store,Digital Wallet,2026-07-25
+SW00800,demo_user_002,expense,666.92,Food,Meal or snacks,Restaurant,Debit Card,2026-07-26
+SW00801,demo_user_002,expense,190.83,Transport,Local travel,Ride Service,Bank Transfer,2026-07-27
+SW00802,demo_user_002,expense,431.71,Entertainment,Leisure,Entertainment Venue,Cash,2026-07-27
+SW00803,demo_user_002,expense,722.3,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-29
+SW00804,demo_user_002,expense,5019.37,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-07-29
+SW00805,demo_user_002,expense,1212.24,Entertainment,Leisure,Entertainment Venue,Cash,2026-07-29
+SW00806,demo_user_002,expense,1788.97,Education,Learning expense,Education Center,Credit Card,2026-07-29
+SW00807,demo_user_002,expense,175.88,Other,Miscellaneous,Local Market,Cash,2026-07-30
+SW00808,demo_user_002,expense,2515.42,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-07-31
+SW00809,demo_user_002,expense,224.67,Transport,Local travel,Ride Service,Cash,2026-07-31
+SW00810,demo_user_002,income,82560.0,Salary,Monthly salary,Employer,Bank Transfer,2026-08-01
+SW00811,demo_user_002,expense,1632.1,Groceries,Household groceries,Grocery Store,Cash,2026-08-01
+SW00812,demo_user_002,expense,493.28,Education,Learning expense,Education Center,Cash,2026-08-01
+SW00813,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-08-02
+SW00814,demo_user_002,expense,459.56,Food,Meal or snacks,Restaurant,Credit Card,2026-08-02
+SW00815,demo_user_002,expense,424.6,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-02
+SW00816,demo_user_002,expense,525.81,Food,Meal or snacks,Restaurant,Credit Card,2026-08-03
+SW00817,demo_user_002,expense,694.06,Transport,Local travel,Ride Service,Debit Card,2026-08-03
+SW00818,demo_user_002,expense,544.36,Food,Meal or snacks,Restaurant,Credit Card,2026-08-05
+SW00819,demo_user_002,expense,550.99,Education,Learning expense,Education Center,Cash,2026-08-05
+SW00820,demo_user_002,expense,328.98,Food,Meal or snacks,Restaurant,Cash,2026-08-06
+SW00821,demo_user_002,expense,2849.61,Shopping,Shopping,Retail Store,Credit Card,2026-08-06
+SW00822,demo_user_002,expense,663.19,Transport,Local travel,Ride Service,Cash,2026-08-07
+SW00823,demo_user_002,expense,896.88,Education,Learning expense,Education Center,Bank Transfer,2026-08-07
+SW00824,demo_user_002,expense,696.53,Transport,Local travel,Ride Service,Cash,2026-08-08
+SW00825,demo_user_002,expense,275.89,Food,Meal or snacks,Restaurant,Credit Card,2026-08-09
+SW00826,demo_user_002,expense,1844.87,Shopping,Shopping,Retail Store,Cash,2026-08-09
+SW00827,demo_user_002,expense,1680.69,Health,Health expense,Health Store,Bank Transfer,2026-08-09
+SW00828,demo_user_002,expense,274.36,Food,Meal or snacks,Restaurant,Bank Transfer,2026-08-10
+SW00829,demo_user_002,expense,300.94,Food,Meal or snacks,Restaurant,Debit Card,2026-08-10
+SW00830,demo_user_002,expense,327.79,Food,Meal or snacks,Restaurant,Cash,2026-08-11
+SW00831,demo_user_002,expense,416.38,Food,Meal or snacks,Restaurant,Bank Transfer,2026-08-13
+SW00832,demo_user_002,expense,846.75,Food,Meal or snacks,Restaurant,Cash,2026-08-13
+SW00833,demo_user_002,expense,348.38,Food,Meal or snacks,Restaurant,Cash,2026-08-15
+SW00834,demo_user_002,expense,1471.37,Other,Miscellaneous,Local Market,Credit Card,2026-08-16
+SW00835,demo_user_002,expense,351.71,Transport,Local travel,Ride Service,Credit Card,2026-08-17
+SW00836,demo_user_002,expense,1717.71,Groceries,Household groceries,Grocery Store,Cash,2026-08-20
+SW00837,demo_user_002,expense,5065.5,Utilities,Utility bill,Utility Provider,Cash,2026-08-21
+SW00838,demo_user_002,expense,311.61,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-08-21
+SW00839,demo_user_002,expense,542.22,Transport,Local travel,Ride Service,Cash,2026-08-23
+SW00840,demo_user_002,expense,1283.01,Entertainment,Leisure,Entertainment Venue,Cash,2026-08-23
+SW00841,demo_user_002,expense,674.72,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-08-23
+SW00842,demo_user_002,expense,2262.37,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-08-24
+SW00843,demo_user_002,expense,577.04,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-26
+SW00844,demo_user_002,expense,1945.09,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-08-26
+SW00845,demo_user_002,expense,842.68,Groceries,Household groceries,Grocery Store,Debit Card,2026-08-26
+SW00846,demo_user_002,expense,757.0,Food,Meal or snacks,Restaurant,Cash,2026-08-27
+SW00847,demo_user_002,expense,612.65,Transport,Local travel,Ride Service,Bank Transfer,2026-08-27
+SW00848,demo_user_002,expense,545.47,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-08-30
+SW00849,demo_user_002,expense,1214.8,Groceries,Household groceries,Grocery Store,Cash,2026-08-31
+SW00850,demo_user_002,income,82880.0,Salary,Monthly salary,Employer,Bank Transfer,2026-09-01
+SW00851,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-09-01
+SW00852,demo_user_002,expense,349.68,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-01
+SW00853,demo_user_002,expense,1547.1,Utilities,Utility bill,Utility Provider,Credit Card,2026-09-01
+SW00854,demo_user_002,expense,858.79,Shopping,Shopping,Retail Store,Credit Card,2026-09-01
+SW00855,demo_user_002,expense,422.98,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-02
+SW00856,demo_user_002,expense,507.7,Food,Meal or snacks,Restaurant,Bank Transfer,2026-09-02
+SW00857,demo_user_002,expense,314.87,Transport,Local travel,Ride Service,Bank Transfer,2026-09-02
+SW00858,demo_user_002,expense,780.25,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-03
+SW00859,demo_user_002,expense,1831.89,Shopping,Shopping,Retail Store,Bank Transfer,2026-09-03
+SW00860,demo_user_002,expense,1911.63,Health,Health expense,Health Store,Bank Transfer,2026-09-05
+SW00861,demo_user_002,expense,755.0,Food,Meal or snacks,Restaurant,Debit Card,2026-09-08
+SW00862,demo_user_002,expense,769.29,Food,Meal or snacks,Restaurant,Debit Card,2026-09-10
+SW00863,demo_user_002,expense,289.91,Transport,Local travel,Ride Service,Cash,2026-09-10
+SW00864,demo_user_002,expense,338.73,Transport,Local travel,Ride Service,Bank Transfer,2026-09-10
+SW00865,demo_user_002,expense,256.3,Transport,Local travel,Ride Service,Cash,2026-09-10
+SW00866,demo_user_002,expense,332.56,Transport,Local travel,Ride Service,Digital Wallet,2026-09-11
+SW00867,demo_user_002,expense,290.52,Transport,Local travel,Ride Service,Cash,2026-09-11
+SW00868,demo_user_002,expense,6603.96,Shopping,Shopping,Retail Store,Credit Card,2026-09-13
+SW00869,demo_user_002,expense,5231.89,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-09-14
+SW00870,demo_user_002,expense,1246.85,Utilities,Utility bill,Utility Provider,Debit Card,2026-09-14
+SW00871,demo_user_002,expense,409.87,Transport,Local travel,Ride Service,Digital Wallet,2026-09-15
+SW00872,demo_user_002,expense,260.18,Transport,Local travel,Ride Service,Bank Transfer,2026-09-15
+SW00873,demo_user_002,expense,1565.2,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-09-16
+SW00874,demo_user_002,expense,244.47,Food,Meal or snacks,Restaurant,Debit Card,2026-09-17
+SW00875,demo_user_002,expense,506.54,Transport,Local travel,Ride Service,Debit Card,2026-09-17
+SW00876,demo_user_002,expense,611.59,Food,Meal or snacks,Restaurant,Debit Card,2026-09-18
+SW00877,demo_user_002,expense,215.85,Transport,Local travel,Ride Service,Digital Wallet,2026-09-18
+SW00878,demo_user_002,expense,261.27,Transport,Local travel,Ride Service,Bank Transfer,2026-09-18
+SW00879,demo_user_002,expense,1793.6,Other,Miscellaneous,Local Market,Digital Wallet,2026-09-20
+SW00880,demo_user_002,expense,193.03,Transport,Local travel,Ride Service,Debit Card,2026-09-21
+SW00881,demo_user_002,expense,501.61,Transport,Local travel,Ride Service,Cash,2026-09-21
+SW00882,demo_user_002,expense,581.58,Food,Meal or snacks,Restaurant,Cash,2026-09-22
+SW00883,demo_user_002,expense,3933.92,Groceries,Household groceries,Grocery Store,Credit Card,2026-09-22
+SW00884,demo_user_002,expense,1048.81,Shopping,Shopping,Retail Store,Digital Wallet,2026-09-23
+SW00885,demo_user_002,expense,2011.89,Education,Learning expense,Education Center,Cash,2026-09-24
+SW00886,demo_user_002,expense,1743.09,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-09-25
+SW00887,demo_user_002,expense,1582.15,Utilities,Utility bill,Utility Provider,Credit Card,2026-09-28
+SW00888,demo_user_002,expense,1188.5,Shopping,Shopping,Retail Store,Bank Transfer,2026-09-28
+SW00889,demo_user_002,expense,444.61,Food,Meal or snacks,Restaurant,Cash,2026-09-29
+SW00890,demo_user_002,expense,730.56,Food,Meal or snacks,Restaurant,Cash,2026-09-29
+SW00891,demo_user_002,expense,535.32,Food,Meal or snacks,Restaurant,Bank Transfer,2026-09-29
+SW00892,demo_user_002,expense,457.49,Food,Meal or snacks,Restaurant,Bank Transfer,2026-09-30
+SW00893,demo_user_002,income,83200.0,Salary,Monthly salary,Employer,Bank Transfer,2026-10-01
+SW00894,demo_user_002,expense,296.45,Transport,Local travel,Ride Service,Cash,2026-10-01
+SW00895,demo_user_002,expense,203.54,Transport,Local travel,Ride Service,Debit Card,2026-10-01
+SW00896,demo_user_002,expense,2083.56,Other,Miscellaneous,Local Market,Digital Wallet,2026-10-01
+SW00897,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-10-02
+SW00898,demo_user_002,expense,550.76,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-10-02
+SW00899,demo_user_002,expense,479.67,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-10-02
+SW00900,demo_user_002,expense,510.57,Food,Meal or snacks,Restaurant,Credit Card,2026-10-03
+SW00901,demo_user_002,expense,562.41,Food,Meal or snacks,Restaurant,Credit Card,2026-10-03
+SW00902,demo_user_002,expense,694.39,Utilities,Utility bill,Utility Provider,Cash,2026-10-05
+SW00903,demo_user_002,expense,399.98,Food,Meal or snacks,Restaurant,Debit Card,2026-10-08
+SW00904,demo_user_002,expense,1392.65,Groceries,Household groceries,Grocery Store,Debit Card,2026-10-08
+SW00905,demo_user_002,expense,1627.88,Shopping,Shopping,Retail Store,Cash,2026-10-08
+SW00906,demo_user_002,expense,1313.11,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-10-08
+SW00907,demo_user_002,expense,1073.41,Education,Learning expense,Education Center,Cash,2026-10-08
+SW00908,demo_user_002,expense,2331.62,Utilities,Utility bill,Utility Provider,Debit Card,2026-10-09
+SW00909,demo_user_002,expense,1152.97,Shopping,Shopping,Retail Store,Debit Card,2026-10-09
+SW00910,demo_user_002,expense,302.84,Transport,Local travel,Ride Service,Credit Card,2026-10-10
+SW00911,demo_user_002,expense,494.94,Food,Meal or snacks,Restaurant,Credit Card,2026-10-11
+SW00912,demo_user_002,expense,2225.9,Groceries,Household groceries,Grocery Store,Credit Card,2026-10-11
+SW00913,demo_user_002,expense,545.42,Food,Meal or snacks,Restaurant,Cash,2026-10-12
+SW00914,demo_user_002,expense,2669.75,Groceries,Household groceries,Grocery Store,Debit Card,2026-10-12
+SW00915,demo_user_002,expense,806.71,Transport,Local travel,Ride Service,Cash,2026-10-12
+SW00916,demo_user_002,expense,459.95,Food,Meal or snacks,Restaurant,Credit Card,2026-10-13
+SW00917,demo_user_002,expense,3030.48,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-10-13
+SW00918,demo_user_002,expense,938.8,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-10-13
+SW00919,demo_user_002,expense,1188.29,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-10-14
+SW00920,demo_user_002,expense,340.99,Food,Meal or snacks,Restaurant,Debit Card,2026-10-15
+SW00921,demo_user_002,expense,280.69,Food,Meal or snacks,Restaurant,Digital Wallet,2026-10-15
+SW00922,demo_user_002,expense,348.7,Food,Meal or snacks,Restaurant,Debit Card,2026-10-16
+SW00923,demo_user_002,expense,619.45,Transport,Local travel,Ride Service,Debit Card,2026-10-16
+SW00924,demo_user_002,expense,1419.48,Education,Learning expense,Education Center,Bank Transfer,2026-10-16
+SW00925,demo_user_002,expense,638.83,Transport,Local travel,Ride Service,Credit Card,2026-10-19
+SW00926,demo_user_002,expense,263.12,Transport,Local travel,Ride Service,Cash,2026-10-20
+SW00927,demo_user_002,expense,598.95,Food,Meal or snacks,Restaurant,Digital Wallet,2026-10-23
+SW00928,demo_user_002,expense,343.99,Transport,Local travel,Ride Service,Digital Wallet,2026-10-23
+SW00929,demo_user_002,expense,3259.4,Groceries,Household groceries,Grocery Store,Credit Card,2026-10-24
+SW00930,demo_user_002,expense,2351.06,Health,Health expense,Health Store,Bank Transfer,2026-10-24
+SW00931,demo_user_002,expense,503.57,Food,Meal or snacks,Restaurant,Digital Wallet,2026-10-25
+SW00932,demo_user_002,expense,547.41,Food,Meal or snacks,Restaurant,Debit Card,2026-10-25
+SW00933,demo_user_002,expense,627.92,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-26
+SW00934,demo_user_002,expense,489.12,Transport,Local travel,Ride Service,Debit Card,2026-10-26
+SW00935,demo_user_002,expense,1374.28,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-10-28
+SW00936,demo_user_002,expense,1514.49,Shopping,Shopping,Retail Store,Digital Wallet,2026-10-28
+SW00937,demo_user_002,expense,384.55,Transport,Local travel,Ride Service,Bank Transfer,2026-10-30
+SW00938,demo_user_002,expense,1650.81,Utilities,Utility bill,Utility Provider,Credit Card,2026-10-30
+SW00939,demo_user_002,expense,1015.05,Groceries,Household groceries,Grocery Store,Debit Card,2026-10-31
+SW00940,demo_user_002,expense,176.53,Transport,Local travel,Ride Service,Cash,2026-10-31
+SW00941,demo_user_002,expense,1423.45,Shopping,Shopping,Retail Store,Debit Card,2026-10-31
+SW00942,demo_user_002,income,83520.0,Salary,Monthly salary,Employer,Bank Transfer,2026-11-01
+SW00943,demo_user_002,expense,309.12,Transport,Local travel,Ride Service,Debit Card,2026-11-01
+SW00944,demo_user_002,expense,424.33,Food,Meal or snacks,Restaurant,Debit Card,2026-11-02
+SW00945,demo_user_002,expense,745.21,Transport,Local travel,Ride Service,Debit Card,2026-11-02
+SW00946,demo_user_002,expense,829.55,Food,Meal or snacks,Restaurant,Bank Transfer,2026-11-03
+SW00947,demo_user_002,expense,525.81,Transport,Local travel,Ride Service,Credit Card,2026-11-03
+SW00948,demo_user_002,expense,854.79,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-11-03
+SW00949,demo_user_002,expense,3142.53,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-11-04
+SW00950,demo_user_002,expense,18000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-11-05
+SW00951,demo_user_002,expense,2320.68,Health,Health expense,Health Store,Digital Wallet,2026-11-05
+SW00952,demo_user_002,expense,813.15,Food,Meal or snacks,Restaurant,Credit Card,2026-11-06
+SW00953,demo_user_002,expense,1982.98,Shopping,Shopping,Retail Store,Bank Transfer,2026-11-06
+SW00954,demo_user_002,expense,875.69,Food,Meal or snacks,Restaurant,Bank Transfer,2026-11-07
+SW00955,demo_user_002,expense,360.55,Food,Meal or snacks,Restaurant,Debit Card,2026-11-07
+SW00956,demo_user_002,expense,828.06,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-08
+SW00957,demo_user_002,expense,1025.76,Food,Meal or snacks,Restaurant,Credit Card,2026-11-09
+SW00958,demo_user_002,expense,260.28,Transport,Local travel,Ride Service,Digital Wallet,2026-11-09
+SW00959,demo_user_002,expense,452.51,Food,Meal or snacks,Restaurant,Bank Transfer,2026-11-10
+SW00960,demo_user_002,expense,654.41,Food,Meal or snacks,Restaurant,Credit Card,2026-11-10
+SW00961,demo_user_002,expense,526.87,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-11
+SW00962,demo_user_002,expense,813.17,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-12
+SW00963,demo_user_002,expense,3386.2,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-11-12
+SW00964,demo_user_002,expense,456.86,Transport,Local travel,Ride Service,Bank Transfer,2026-11-13
+SW00965,demo_user_002,expense,549.02,Transport,Local travel,Ride Service,Cash,2026-11-13
+SW00966,demo_user_002,expense,756.96,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-11-14
+SW00967,demo_user_002,expense,1049.0,Other,Miscellaneous,Local Market,Digital Wallet,2026-11-15
+SW00968,demo_user_002,expense,1408.45,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-11-16
+SW00969,demo_user_002,expense,964.5,Transport,Local travel,Ride Service,Credit Card,2026-11-17
+SW00970,demo_user_002,expense,3487.4,Groceries,Household groceries,Grocery Store,Cash,2026-11-18
+SW00971,demo_user_002,expense,1793.44,Shopping,Shopping,Retail Store,Debit Card,2026-11-18
+SW00972,demo_user_002,expense,674.5,Shopping,Shopping,Retail Store,Credit Card,2026-11-18
+SW00973,demo_user_002,expense,395.14,Transport,Local travel,Ride Service,Digital Wallet,2026-11-19
+SW00974,demo_user_002,expense,1610.22,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-11-22
+SW00975,demo_user_002,expense,7424.58,Health,Health expense,Health Store,Credit Card,2026-11-22
+SW00976,demo_user_002,expense,634.58,Food,Meal or snacks,Restaurant,Credit Card,2026-11-23
+SW00977,demo_user_002,expense,465.78,Transport,Local travel,Ride Service,Digital Wallet,2026-11-23
+SW00978,demo_user_002,expense,871.05,Entertainment,Leisure,Entertainment Venue,Cash,2026-11-23
+SW00979,demo_user_002,expense,2741.15,Education,Learning expense,Education Center,Debit Card,2026-11-24
+SW00980,demo_user_002,expense,807.52,Other,Miscellaneous,Local Market,Debit Card,2026-11-24
+SW00981,demo_user_002,expense,889.53,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-11-25
+SW00982,demo_user_002,expense,2164.61,Utilities,Utility bill,Utility Provider,Debit Card,2026-11-25
+SW00983,demo_user_002,expense,562.48,Food,Meal or snacks,Restaurant,Debit Card,2026-11-26
+SW00984,demo_user_002,expense,1021.37,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-11-26
+SW00985,demo_user_002,expense,898.67,Shopping,Shopping,Retail Store,Credit Card,2026-11-30
+SW00986,demo_user_003,income,58000.0,Salary,Monthly salary,Employer,Bank Transfer,2025-12-01
+SW00987,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2025-12-02
+SW00988,demo_user_003,expense,157.33,Food,Meal or snacks,Restaurant,Bank Transfer,2025-12-02
+SW00989,demo_user_003,expense,3479.97,Shopping,Shopping,Retail Store,Credit Card,2025-12-02
+SW00990,demo_user_003,expense,977.54,Other,Miscellaneous,Local Market,Credit Card,2025-12-04
+SW00991,demo_user_003,expense,484.26,Transport,Local travel,Ride Service,Bank Transfer,2025-12-05
+SW00992,demo_user_003,expense,383.2,Transport,Local travel,Ride Service,Debit Card,2025-12-05
+SW00993,demo_user_003,expense,259.56,Transport,Local travel,Ride Service,Debit Card,2025-12-06
+SW00994,demo_user_003,expense,1781.23,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2025-12-06
+SW00995,demo_user_003,expense,633.81,Utilities,Utility bill,Utility Provider,Cash,2025-12-07
+SW00996,demo_user_003,expense,176.49,Food,Meal or snacks,Restaurant,Debit Card,2025-12-08
+SW00997,demo_user_003,expense,1351.0,Groceries,Household groceries,Grocery Store,Cash,2025-12-08
+SW00998,demo_user_003,expense,200.97,Food,Meal or snacks,Restaurant,Digital Wallet,2025-12-09
+SW00999,demo_user_003,expense,248.39,Food,Meal or snacks,Restaurant,Debit Card,2025-12-09
+SW01000,demo_user_003,expense,164.26,Food,Meal or snacks,Restaurant,Cash,2025-12-09
+SW01001,demo_user_003,expense,106.07,Food,Meal or snacks,Restaurant,Debit Card,2025-12-09
+SW01002,demo_user_003,expense,339.72,Transport,Local travel,Ride Service,Credit Card,2025-12-10
+SW01003,demo_user_003,expense,613.0,Utilities,Utility bill,Utility Provider,Cash,2025-12-11
+SW01004,demo_user_003,expense,254.13,Food,Meal or snacks,Restaurant,Credit Card,2025-12-13
+SW01005,demo_user_003,expense,216.85,Transport,Local travel,Ride Service,Cash,2025-12-13
+SW01006,demo_user_003,expense,14500.0,Shopping,Shopping,Retail Store,Credit Card,2025-12-13
+SW01007,demo_user_003,expense,249.68,Food,Meal or snacks,Restaurant,Cash,2025-12-14
+SW01008,demo_user_003,expense,112.01,Food,Meal or snacks,Restaurant,Debit Card,2025-12-14
+SW01009,demo_user_003,expense,198.29,Food,Meal or snacks,Restaurant,Debit Card,2025-12-15
+SW01010,demo_user_003,expense,1602.41,Groceries,Household groceries,Grocery Store,Credit Card,2025-12-15
+SW01011,demo_user_003,expense,160.24,Food,Meal or snacks,Restaurant,Bank Transfer,2025-12-16
+SW01012,demo_user_003,expense,345.59,Transport,Local travel,Ride Service,Credit Card,2025-12-17
+SW01013,demo_user_003,expense,743.31,Utilities,Utility bill,Utility Provider,Digital Wallet,2025-12-17
+SW01014,demo_user_003,expense,2973.57,Groceries,Household groceries,Grocery Store,Digital Wallet,2025-12-18
+SW01015,demo_user_003,expense,623.27,Utilities,Utility bill,Utility Provider,Digital Wallet,2025-12-18
+SW01016,demo_user_003,expense,229.59,Food,Meal or snacks,Restaurant,Cash,2025-12-19
+SW01017,demo_user_003,expense,556.59,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2025-12-19
+SW01018,demo_user_003,expense,159.91,Food,Meal or snacks,Restaurant,Debit Card,2025-12-20
+SW01019,demo_user_003,expense,291.47,Food,Meal or snacks,Restaurant,Bank Transfer,2025-12-20
+SW01020,demo_user_003,expense,2776.81,Groceries,Household groceries,Grocery Store,Cash,2025-12-20
+SW01021,demo_user_003,expense,326.77,Transport,Local travel,Ride Service,Bank Transfer,2025-12-20
+SW01022,demo_user_003,expense,204.03,Food,Meal or snacks,Restaurant,Debit Card,2025-12-21
+SW01023,demo_user_003,expense,200.6,Food,Meal or snacks,Restaurant,Credit Card,2025-12-22
+SW01024,demo_user_003,expense,215.19,Food,Meal or snacks,Restaurant,Digital Wallet,2025-12-22
+SW01025,demo_user_003,expense,217.12,Food,Meal or snacks,Restaurant,Credit Card,2025-12-22
+SW01026,demo_user_003,expense,512.13,Food,Meal or snacks,Restaurant,Digital Wallet,2025-12-23
+SW01027,demo_user_003,expense,1533.23,Education,Learning expense,Education Center,Credit Card,2025-12-23
+SW01028,demo_user_003,expense,276.05,Food,Meal or snacks,Restaurant,Credit Card,2025-12-25
+SW01029,demo_user_003,expense,293.9,Transport,Local travel,Ride Service,Credit Card,2025-12-26
+SW01030,demo_user_003,expense,442.37,Utilities,Utility bill,Utility Provider,Credit Card,2025-12-26
+SW01031,demo_user_003,expense,1488.5,Health,Health expense,Health Store,Bank Transfer,2025-12-28
+SW01032,demo_user_003,expense,698.88,Transport,Local travel,Ride Service,Bank Transfer,2025-12-29
+SW01033,demo_user_003,expense,1036.61,Utilities,Utility bill,Utility Provider,Digital Wallet,2025-12-29
+SW01034,demo_user_003,expense,233.95,Food,Meal or snacks,Restaurant,Cash,2025-12-30
+SW01035,demo_user_003,income,58232.0,Salary,Monthly salary,Employer,Bank Transfer,2026-01-01
+SW01036,demo_user_003,expense,270.19,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-01
+SW01037,demo_user_003,expense,154.64,Transport,Local travel,Ride Service,Digital Wallet,2026-01-02
+SW01038,demo_user_003,expense,2155.32,Shopping,Shopping,Retail Store,Cash,2026-01-02
+SW01039,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-01-03
+SW01040,demo_user_003,expense,351.57,Food,Meal or snacks,Restaurant,Cash,2026-01-03
+SW01041,demo_user_003,expense,320.17,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-05
+SW01042,demo_user_003,expense,1406.05,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-01-05
+SW01043,demo_user_003,expense,351.38,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-08
+SW01044,demo_user_003,expense,4616.07,Groceries,Household groceries,Grocery Store,Debit Card,2026-01-08
+SW01045,demo_user_003,expense,238.49,Food,Meal or snacks,Restaurant,Credit Card,2026-01-09
+SW01046,demo_user_003,expense,165.25,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-10
+SW01047,demo_user_003,expense,1553.55,Education,Learning expense,Education Center,Credit Card,2026-01-10
+SW01048,demo_user_003,expense,414.12,Transport,Local travel,Ride Service,Digital Wallet,2026-01-11
+SW01049,demo_user_003,expense,1616.69,Health,Health expense,Health Store,Cash,2026-01-11
+SW01050,demo_user_003,expense,208.64,Food,Meal or snacks,Restaurant,Bank Transfer,2026-01-13
+SW01051,demo_user_003,expense,853.02,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-01-14
+SW01052,demo_user_003,expense,1268.63,Other,Miscellaneous,Local Market,Bank Transfer,2026-01-16
+SW01053,demo_user_003,expense,309.19,Transport,Local travel,Ride Service,Debit Card,2026-01-17
+SW01054,demo_user_003,expense,284.58,Transport,Local travel,Ride Service,Debit Card,2026-01-17
+SW01055,demo_user_003,expense,563.6,Food,Meal or snacks,Restaurant,Debit Card,2026-01-18
+SW01056,demo_user_003,expense,849.15,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-01-18
+SW01057,demo_user_003,expense,4215.92,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-01-20
+SW01058,demo_user_003,expense,348.56,Food,Meal or snacks,Restaurant,Cash,2026-01-21
+SW01059,demo_user_003,expense,269.19,Food,Meal or snacks,Restaurant,Cash,2026-01-21
+SW01060,demo_user_003,expense,3574.1,Groceries,Household groceries,Grocery Store,Debit Card,2026-01-21
+SW01061,demo_user_003,expense,409.28,Transport,Local travel,Ride Service,Cash,2026-01-21
+SW01062,demo_user_003,expense,198.49,Transport,Local travel,Ride Service,Digital Wallet,2026-01-21
+SW01063,demo_user_003,expense,758.05,Utilities,Utility bill,Utility Provider,Credit Card,2026-01-21
+SW01064,demo_user_003,expense,314.06,Transport,Local travel,Ride Service,Credit Card,2026-01-22
+SW01065,demo_user_003,expense,475.66,Food,Meal or snacks,Restaurant,Debit Card,2026-01-23
+SW01066,demo_user_003,expense,661.38,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-01-23
+SW01067,demo_user_003,expense,279.83,Transport,Local travel,Ride Service,Bank Transfer,2026-01-24
+SW01068,demo_user_003,expense,739.28,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-01-24
+SW01069,demo_user_003,expense,599.85,Utilities,Utility bill,Utility Provider,Credit Card,2026-01-26
+SW01070,demo_user_003,expense,190.02,Food,Meal or snacks,Restaurant,Cash,2026-01-27
+SW01071,demo_user_003,expense,501.67,Food,Meal or snacks,Restaurant,Cash,2026-01-27
+SW01072,demo_user_003,expense,181.58,Transport,Local travel,Ride Service,Bank Transfer,2026-01-28
+SW01073,demo_user_003,expense,602.26,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-01-28
+SW01074,demo_user_003,expense,1681.99,Shopping,Shopping,Retail Store,Cash,2026-01-29
+SW01075,demo_user_003,expense,179.3,Food,Meal or snacks,Restaurant,Digital Wallet,2026-01-30
+SW01076,demo_user_003,income,58464.0,Salary,Monthly salary,Employer,Bank Transfer,2026-02-01
+SW01077,demo_user_003,expense,199.0,Food,Meal or snacks,Restaurant,Cash,2026-02-01
+SW01078,demo_user_003,expense,348.78,Food,Meal or snacks,Restaurant,Cash,2026-02-01
+SW01079,demo_user_003,expense,3707.79,Shopping,Shopping,Retail Store,Credit Card,2026-02-01
+SW01080,demo_user_003,expense,1790.41,Health,Health expense,Health Store,Digital Wallet,2026-02-01
+SW01081,demo_user_003,expense,349.02,Food,Meal or snacks,Restaurant,Cash,2026-02-02
+SW01082,demo_user_003,expense,273.32,Transport,Local travel,Ride Service,Digital Wallet,2026-02-02
+SW01083,demo_user_003,expense,1319.19,Groceries,Household groceries,Grocery Store,Credit Card,2026-02-04
+SW01084,demo_user_003,expense,277.13,Transport,Local travel,Ride Service,Digital Wallet,2026-02-04
+SW01085,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-02-05
+SW01086,demo_user_003,expense,376.72,Food,Meal or snacks,Restaurant,Digital Wallet,2026-02-06
+SW01087,demo_user_003,expense,271.42,Transport,Local travel,Ride Service,Credit Card,2026-02-06
+SW01088,demo_user_003,expense,222.27,Transport,Local travel,Ride Service,Cash,2026-02-06
+SW01089,demo_user_003,expense,254.17,Transport,Local travel,Ride Service,Debit Card,2026-02-06
+SW01090,demo_user_003,expense,1548.84,Education,Learning expense,Education Center,Cash,2026-02-06
+SW01091,demo_user_003,expense,310.44,Food,Meal or snacks,Restaurant,Bank Transfer,2026-02-07
+SW01092,demo_user_003,expense,418.82,Food,Meal or snacks,Restaurant,Debit Card,2026-02-08
+SW01093,demo_user_003,expense,837.3,Other,Miscellaneous,Local Market,Debit Card,2026-02-08
+SW01094,demo_user_003,expense,131.77,Transport,Local travel,Ride Service,Digital Wallet,2026-02-10
+SW01095,demo_user_003,expense,395.3,Food,Meal or snacks,Restaurant,Cash,2026-02-12
+SW01096,demo_user_003,expense,459.64,Food,Meal or snacks,Restaurant,Credit Card,2026-02-13
+SW01097,demo_user_003,expense,390.48,Food,Meal or snacks,Restaurant,Digital Wallet,2026-02-13
+SW01098,demo_user_003,expense,298.2,Food,Meal or snacks,Restaurant,Credit Card,2026-02-13
+SW01099,demo_user_003,expense,102.14,Transport,Local travel,Ride Service,Cash,2026-02-13
+SW01100,demo_user_003,expense,366.2,Food,Meal or snacks,Restaurant,Debit Card,2026-02-14
+SW01101,demo_user_003,expense,453.53,Food,Meal or snacks,Restaurant,Debit Card,2026-02-16
+SW01102,demo_user_003,expense,192.94,Transport,Local travel,Ride Service,Debit Card,2026-02-16
+SW01103,demo_user_003,expense,345.89,Food,Meal or snacks,Restaurant,Credit Card,2026-02-17
+SW01104,demo_user_003,expense,2558.13,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-02-19
+SW01105,demo_user_003,expense,254.47,Food,Meal or snacks,Restaurant,Cash,2026-02-20
+SW01106,demo_user_003,expense,213.78,Transport,Local travel,Ride Service,Credit Card,2026-02-20
+SW01107,demo_user_003,expense,382.27,Transport,Local travel,Ride Service,Cash,2026-02-20
+SW01108,demo_user_003,expense,211.36,Transport,Local travel,Ride Service,Digital Wallet,2026-02-20
+SW01109,demo_user_003,expense,1334.0,Groceries,Household groceries,Grocery Store,Cash,2026-02-21
+SW01110,demo_user_003,expense,1245.38,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-02-22
+SW01111,demo_user_003,expense,1215.86,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-02-24
+SW01112,demo_user_003,expense,3944.33,Utilities,Utility bill,Utility Provider,Debit Card,2026-02-25
+SW01113,demo_user_003,expense,411.31,Other,Miscellaneous,Local Market,Credit Card,2026-02-25
+SW01114,demo_user_003,expense,207.87,Food,Meal or snacks,Restaurant,Debit Card,2026-02-26
+SW01115,demo_user_003,expense,1165.84,Groceries,Household groceries,Grocery Store,Credit Card,2026-02-26
+SW01116,demo_user_003,expense,1506.42,Groceries,Household groceries,Grocery Store,Debit Card,2026-02-28
+SW01117,demo_user_003,expense,321.06,Transport,Local travel,Ride Service,Cash,2026-02-28
+SW01118,demo_user_003,income,58696.0,Salary,Monthly salary,Employer,Bank Transfer,2026-03-01
+SW01119,demo_user_003,expense,1920.25,Groceries,Household groceries,Grocery Store,Cash,2026-03-01
+SW01120,demo_user_003,expense,219.75,Transport,Local travel,Ride Service,Debit Card,2026-03-02
+SW01121,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-03-03
+SW01122,demo_user_003,expense,235.2,Transport,Local travel,Ride Service,Debit Card,2026-03-03
+SW01123,demo_user_003,expense,263.14,Food,Meal or snacks,Restaurant,Debit Card,2026-03-06
+SW01124,demo_user_003,expense,210.32,Food,Meal or snacks,Restaurant,Credit Card,2026-03-06
+SW01125,demo_user_003,expense,450.77,Food,Meal or snacks,Restaurant,Debit Card,2026-03-06
+SW01126,demo_user_003,expense,378.5,Food,Meal or snacks,Restaurant,Debit Card,2026-03-07
+SW01127,demo_user_003,expense,279.98,Food,Meal or snacks,Restaurant,Cash,2026-03-07
+SW01128,demo_user_003,expense,171.69,Transport,Local travel,Ride Service,Debit Card,2026-03-07
+SW01129,demo_user_003,expense,553.33,Food,Meal or snacks,Restaurant,Debit Card,2026-03-08
+SW01130,demo_user_003,expense,2957.13,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-03-08
+SW01131,demo_user_003,expense,107.48,Transport,Local travel,Ride Service,Bank Transfer,2026-03-08
+SW01132,demo_user_003,expense,1359.25,Health,Health expense,Health Store,Digital Wallet,2026-03-08
+SW01133,demo_user_003,expense,358.66,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-03-09
+SW01134,demo_user_003,expense,1124.52,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-03-09
+SW01135,demo_user_003,expense,324.84,Other,Miscellaneous,Local Market,Debit Card,2026-03-09
+SW01136,demo_user_003,expense,425.92,Food,Meal or snacks,Restaurant,Debit Card,2026-03-10
+SW01137,demo_user_003,expense,364.77,Food,Meal or snacks,Restaurant,Bank Transfer,2026-03-10
+SW01138,demo_user_003,expense,1642.07,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-03-10
+SW01139,demo_user_003,expense,182.69,Transport,Local travel,Ride Service,Digital Wallet,2026-03-10
+SW01140,demo_user_003,expense,1223.28,Utilities,Utility bill,Utility Provider,Credit Card,2026-03-11
+SW01141,demo_user_003,expense,1865.54,Groceries,Household groceries,Grocery Store,Credit Card,2026-03-12
+SW01142,demo_user_003,expense,528.75,Food,Meal or snacks,Restaurant,Bank Transfer,2026-03-13
+SW01143,demo_user_003,expense,518.94,Food,Meal or snacks,Restaurant,Cash,2026-03-13
+SW01144,demo_user_003,expense,144.96,Transport,Local travel,Ride Service,Cash,2026-03-13
+SW01145,demo_user_003,expense,233.73,Transport,Local travel,Ride Service,Debit Card,2026-03-14
+SW01146,demo_user_003,expense,196.96,Transport,Local travel,Ride Service,Cash,2026-03-14
+SW01147,demo_user_003,expense,979.53,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-03-14
+SW01148,demo_user_003,expense,298.83,Other,Miscellaneous,Local Market,Digital Wallet,2026-03-16
+SW01149,demo_user_003,expense,3443.94,Shopping,Shopping,Retail Store,Credit Card,2026-03-18
+SW01150,demo_user_003,expense,922.03,Utilities,Utility bill,Utility Provider,Credit Card,2026-03-22
+SW01151,demo_user_003,expense,1000.08,Entertainment,Leisure,Entertainment Venue,Cash,2026-03-22
+SW01152,demo_user_003,expense,257.01,Other,Miscellaneous,Local Market,Debit Card,2026-03-22
+SW01153,demo_user_003,expense,424.39,Food,Meal or snacks,Restaurant,Digital Wallet,2026-03-23
+SW01154,demo_user_003,expense,211.18,Transport,Local travel,Ride Service,Cash,2026-03-23
+SW01155,demo_user_003,expense,257.4,Transport,Local travel,Ride Service,Credit Card,2026-03-23
+SW01156,demo_user_003,expense,160.98,Transport,Local travel,Ride Service,Cash,2026-03-23
+SW01157,demo_user_003,expense,566.18,Food,Meal or snacks,Restaurant,Digital Wallet,2026-03-24
+SW01158,demo_user_003,expense,328.76,Transport,Local travel,Ride Service,Cash,2026-03-25
+SW01159,demo_user_003,expense,241.02,Transport,Local travel,Ride Service,Debit Card,2026-03-25
+SW01160,demo_user_003,expense,153.77,Food,Meal or snacks,Restaurant,Credit Card,2026-03-26
+SW01161,demo_user_003,expense,1088.74,Utilities,Utility bill,Utility Provider,Cash,2026-03-27
+SW01162,demo_user_003,expense,140.65,Transport,Local travel,Ride Service,Digital Wallet,2026-03-28
+SW01163,demo_user_003,expense,504.17,Other,Miscellaneous,Local Market,Digital Wallet,2026-03-29
+SW01164,demo_user_003,expense,842.19,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-03-30
+SW01165,demo_user_003,expense,234.64,Transport,Local travel,Ride Service,Cash,2026-03-30
+SW01166,demo_user_003,expense,358.78,Transport,Local travel,Ride Service,Cash,2026-03-30
+SW01167,demo_user_003,expense,1519.04,Education,Learning expense,Education Center,Digital Wallet,2026-03-30
+SW01168,demo_user_003,expense,243.63,Food,Meal or snacks,Restaurant,Debit Card,2026-03-31
+SW01169,demo_user_003,income,58928.0,Salary,Monthly salary,Employer,Bank Transfer,2026-04-01
+SW01170,demo_user_003,expense,189.5,Transport,Local travel,Ride Service,Cash,2026-04-01
+SW01171,demo_user_003,expense,198.41,Transport,Local travel,Ride Service,Bank Transfer,2026-04-02
+SW01172,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-04-03
+SW01173,demo_user_003,expense,337.1,Food,Meal or snacks,Restaurant,Cash,2026-04-04
+SW01174,demo_user_003,expense,213.79,Food,Meal or snacks,Restaurant,Credit Card,2026-04-04
+SW01175,demo_user_003,expense,132.84,Transport,Local travel,Ride Service,Credit Card,2026-04-05
+SW01176,demo_user_003,expense,2929.6,Shopping,Shopping,Retail Store,Cash,2026-04-05
+SW01177,demo_user_003,expense,4974.16,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-04-06
+SW01178,demo_user_003,expense,176.73,Other,Miscellaneous,Local Market,Bank Transfer,2026-04-07
+SW01179,demo_user_003,expense,152.23,Transport,Local travel,Ride Service,Digital Wallet,2026-04-08
+SW01180,demo_user_003,expense,267.91,Food,Meal or snacks,Restaurant,Credit Card,2026-04-09
+SW01181,demo_user_003,expense,450.94,Food,Meal or snacks,Restaurant,Credit Card,2026-04-09
+SW01182,demo_user_003,expense,256.04,Food,Meal or snacks,Restaurant,Cash,2026-04-09
+SW01183,demo_user_003,expense,202.88,Transport,Local travel,Ride Service,Debit Card,2026-04-09
+SW01184,demo_user_003,expense,135.41,Transport,Local travel,Ride Service,Debit Card,2026-04-09
+SW01185,demo_user_003,expense,215.12,Other,Miscellaneous,Local Market,Credit Card,2026-04-10
+SW01186,demo_user_003,expense,537.71,Food,Meal or snacks,Restaurant,Cash,2026-04-11
+SW01187,demo_user_003,expense,251.09,Transport,Local travel,Ride Service,Cash,2026-04-11
+SW01188,demo_user_003,expense,343.58,Transport,Local travel,Ride Service,Cash,2026-04-11
+SW01189,demo_user_003,expense,3425.41,Groceries,Household groceries,Grocery Store,Credit Card,2026-04-13
+SW01190,demo_user_003,expense,217.7,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-15
+SW01191,demo_user_003,expense,333.95,Food,Meal or snacks,Restaurant,Cash,2026-04-15
+SW01192,demo_user_003,expense,415.44,Transport,Local travel,Ride Service,Credit Card,2026-04-15
+SW01193,demo_user_003,expense,159.22,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-16
+SW01194,demo_user_003,expense,347.26,Food,Meal or snacks,Restaurant,Credit Card,2026-04-17
+SW01195,demo_user_003,expense,1216.28,Shopping,Shopping,Retail Store,Debit Card,2026-04-20
+SW01196,demo_user_003,expense,202.56,Other,Miscellaneous,Local Market,Digital Wallet,2026-04-20
+SW01197,demo_user_003,expense,270.07,Other,Miscellaneous,Local Market,Digital Wallet,2026-04-21
+SW01198,demo_user_003,expense,145.5,Transport,Local travel,Ride Service,Cash,2026-04-22
+SW01199,demo_user_003,expense,3922.52,Utilities,Utility bill,Utility Provider,Cash,2026-04-23
+SW01200,demo_user_003,expense,532.16,Food,Meal or snacks,Restaurant,Digital Wallet,2026-04-24
+SW01201,demo_user_003,expense,1775.89,Education,Learning expense,Education Center,Credit Card,2026-04-24
+SW01202,demo_user_003,expense,2027.08,Health,Health expense,Health Store,Digital Wallet,2026-04-25
+SW01203,demo_user_003,expense,411.01,Food,Meal or snacks,Restaurant,Digital Wallet,2026-04-26
+SW01204,demo_user_003,expense,466.08,Food,Meal or snacks,Restaurant,Bank Transfer,2026-04-26
+SW01205,demo_user_003,expense,287.77,Transport,Local travel,Ride Service,Debit Card,2026-04-26
+SW01206,demo_user_003,expense,209.39,Other,Miscellaneous,Local Market,Bank Transfer,2026-04-26
+SW01207,demo_user_003,expense,2448.94,Entertainment,Leisure,Entertainment Venue,Cash,2026-04-27
+SW01208,demo_user_003,expense,378.68,Food,Meal or snacks,Restaurant,Digital Wallet,2026-04-30
+SW01209,demo_user_003,expense,294.55,Transport,Local travel,Ride Service,Debit Card,2026-04-30
+SW01210,demo_user_003,expense,339.3,Transport,Local travel,Ride Service,Credit Card,2026-04-30
+SW01211,demo_user_003,expense,238.82,Other,Miscellaneous,Local Market,Credit Card,2026-04-30
+SW01212,demo_user_003,income,59160.0,Salary,Monthly salary,Employer,Bank Transfer,2026-05-01
+SW01213,demo_user_003,expense,489.84,Food,Meal or snacks,Restaurant,Cash,2026-05-01
+SW01214,demo_user_003,expense,289.89,Transport,Local travel,Ride Service,Credit Card,2026-05-01
+SW01215,demo_user_003,expense,855.98,Utilities,Utility bill,Utility Provider,Debit Card,2026-05-02
+SW01216,demo_user_003,expense,691.33,Utilities,Utility bill,Utility Provider,Debit Card,2026-05-02
+SW01217,demo_user_003,expense,660.83,Food,Meal or snacks,Restaurant,Digital Wallet,2026-05-03
+SW01218,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-05-04
+SW01219,demo_user_003,expense,533.77,Food,Meal or snacks,Restaurant,Digital Wallet,2026-05-04
+SW01220,demo_user_003,expense,449.86,Food,Meal or snacks,Restaurant,Credit Card,2026-05-06
+SW01221,demo_user_003,expense,1262.23,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-05-06
+SW01222,demo_user_003,expense,1641.15,Groceries,Household groceries,Grocery Store,Cash,2026-05-09
+SW01223,demo_user_003,expense,450.16,Transport,Local travel,Ride Service,Bank Transfer,2026-05-09
+SW01224,demo_user_003,expense,496.94,Entertainment,Leisure,Entertainment Venue,Cash,2026-05-11
+SW01225,demo_user_003,expense,225.29,Transport,Local travel,Ride Service,Digital Wallet,2026-05-12
+SW01226,demo_user_003,expense,300.19,Food,Meal or snacks,Restaurant,Debit Card,2026-05-14
+SW01227,demo_user_003,expense,1849.33,Groceries,Household groceries,Grocery Store,Debit Card,2026-05-14
+SW01228,demo_user_003,expense,233.89,Transport,Local travel,Ride Service,Debit Card,2026-05-14
+SW01229,demo_user_003,expense,399.19,Transport,Local travel,Ride Service,Digital Wallet,2026-05-14
+SW01230,demo_user_003,expense,447.63,Transport,Local travel,Ride Service,Bank Transfer,2026-05-14
+SW01231,demo_user_003,expense,432.65,Utilities,Utility bill,Utility Provider,Credit Card,2026-05-14
+SW01232,demo_user_003,expense,583.32,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-05-14
+SW01233,demo_user_003,expense,625.25,Food,Meal or snacks,Restaurant,Digital Wallet,2026-05-17
+SW01234,demo_user_003,expense,1798.72,Health,Health expense,Health Store,Cash,2026-05-18
+SW01235,demo_user_003,expense,1069.62,Other,Miscellaneous,Local Market,Cash,2026-05-20
+SW01236,demo_user_003,expense,588.88,Food,Meal or snacks,Restaurant,Cash,2026-05-22
+SW01237,demo_user_003,expense,352.06,Transport,Local travel,Ride Service,Debit Card,2026-05-23
+SW01238,demo_user_003,expense,341.8,Transport,Local travel,Ride Service,Bank Transfer,2026-05-24
+SW01239,demo_user_003,expense,3604.02,Shopping,Shopping,Retail Store,Debit Card,2026-05-24
+SW01240,demo_user_003,expense,568.88,Entertainment,Leisure,Entertainment Venue,Cash,2026-05-24
+SW01241,demo_user_003,expense,407.89,Transport,Local travel,Ride Service,Credit Card,2026-05-25
+SW01242,demo_user_003,expense,1927.32,Groceries,Household groceries,Grocery Store,Credit Card,2026-05-26
+SW01243,demo_user_003,expense,359.16,Food,Meal or snacks,Restaurant,Cash,2026-05-27
+SW01244,demo_user_003,expense,460.64,Utilities,Utility bill,Utility Provider,Cash,2026-05-27
+SW01245,demo_user_003,expense,1362.26,Education,Learning expense,Education Center,Cash,2026-05-29
+SW01246,demo_user_003,expense,1322.91,Food,Meal or snacks,Restaurant,Credit Card,2026-05-29
+SW01247,demo_user_003,expense,448.25,Food,Meal or snacks,Restaurant,Credit Card,2026-05-30
+SW01248,demo_user_003,expense,235.69,Food,Meal or snacks,Restaurant,Cash,2026-05-31
+SW01249,demo_user_003,expense,1266.13,Groceries,Household groceries,Grocery Store,Cash,2026-05-31
+SW01250,demo_user_003,income,59392.0,Salary,Monthly salary,Employer,Bank Transfer,2026-06-01
+SW01251,demo_user_003,expense,363.57,Food,Meal or snacks,Restaurant,Bank Transfer,2026-06-01
+SW01252,demo_user_003,expense,201.02,Transport,Local travel,Ride Service,Credit Card,2026-06-01
+SW01253,demo_user_003,expense,210.94,Transport,Local travel,Ride Service,Bank Transfer,2026-06-03
+SW01254,demo_user_003,expense,133.61,Transport,Local travel,Ride Service,Digital Wallet,2026-06-04
+SW01255,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-06-05
+SW01256,demo_user_003,expense,366.75,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-05
+SW01257,demo_user_003,expense,261.86,Transport,Local travel,Ride Service,Debit Card,2026-06-05
+SW01258,demo_user_003,expense,420.72,Food,Meal or snacks,Restaurant,Digital Wallet,2026-06-06
+SW01259,demo_user_003,expense,764.29,Food,Meal or snacks,Restaurant,Bank Transfer,2026-06-06
+SW01260,demo_user_003,expense,500.78,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-06-06
+SW01261,demo_user_003,expense,86.74,Transport,Local travel,Ride Service,Cash,2026-06-07
+SW01262,demo_user_003,expense,1838.84,Food,Meal or snacks,Restaurant,Credit Card,2026-06-07
+SW01263,demo_user_003,expense,247.88,Food,Meal or snacks,Restaurant,Credit Card,2026-06-09
+SW01264,demo_user_003,expense,54.47,Transport,Local travel,Ride Service,Debit Card,2026-06-09
+SW01265,demo_user_003,expense,161.25,Transport,Local travel,Ride Service,Digital Wallet,2026-06-09
+SW01266,demo_user_003,expense,371.75,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-06-09
+SW01267,demo_user_003,expense,179.79,Food,Meal or snacks,Restaurant,Debit Card,2026-06-10
+SW01268,demo_user_003,expense,1770.64,Shopping,Shopping,Retail Store,Digital Wallet,2026-06-11
+SW01269,demo_user_003,expense,1288.82,Other,Miscellaneous,Local Market,Cash,2026-06-11
+SW01270,demo_user_003,expense,317.39,Health,Health expense,Health Store,Cash,2026-06-12
+SW01271,demo_user_003,expense,1581.62,Education,Learning expense,Education Center,Cash,2026-06-13
+SW01272,demo_user_003,expense,145.89,Transport,Local travel,Ride Service,Debit Card,2026-06-14
+SW01273,demo_user_003,expense,1212.53,Health,Health expense,Health Store,Digital Wallet,2026-06-14
+SW01274,demo_user_003,expense,401.1,Food,Meal or snacks,Restaurant,Debit Card,2026-06-15
+SW01275,demo_user_003,expense,534.55,Food,Meal or snacks,Restaurant,Debit Card,2026-06-15
+SW01276,demo_user_003,expense,471.18,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-06-15
+SW01277,demo_user_003,expense,1549.33,Groceries,Household groceries,Grocery Store,Cash,2026-06-16
+SW01278,demo_user_003,expense,3730.62,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-06-16
+SW01279,demo_user_003,expense,178.21,Transport,Local travel,Ride Service,Bank Transfer,2026-06-16
+SW01280,demo_user_003,expense,1422.04,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-06-18
+SW01281,demo_user_003,expense,244.63,Transport,Local travel,Ride Service,Credit Card,2026-06-19
+SW01282,demo_user_003,expense,1696.44,Shopping,Shopping,Retail Store,Credit Card,2026-06-19
+SW01283,demo_user_003,expense,240.26,Food,Meal or snacks,Restaurant,Cash,2026-06-21
+SW01284,demo_user_003,expense,2386.77,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-06-21
+SW01285,demo_user_003,expense,1604.14,Utilities,Utility bill,Utility Provider,Debit Card,2026-06-21
+SW01286,demo_user_003,expense,233.35,Transport,Local travel,Ride Service,Digital Wallet,2026-06-22
+SW01287,demo_user_003,expense,337.84,Food,Meal or snacks,Restaurant,Credit Card,2026-06-23
+SW01288,demo_user_003,expense,238.62,Transport,Local travel,Ride Service,Credit Card,2026-06-24
+SW01289,demo_user_003,expense,203.67,Transport,Local travel,Ride Service,Bank Transfer,2026-06-24
+SW01290,demo_user_003,expense,453.28,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-06-24
+SW01291,demo_user_003,expense,210.63,Transport,Local travel,Ride Service,Cash,2026-06-25
+SW01292,demo_user_003,expense,631.41,Food,Meal or snacks,Restaurant,Credit Card,2026-06-26
+SW01293,demo_user_003,expense,198.21,Transport,Local travel,Ride Service,Cash,2026-06-27
+SW01294,demo_user_003,expense,273.36,Food,Meal or snacks,Restaurant,Bank Transfer,2026-06-29
+SW01295,demo_user_003,expense,264.4,Transport,Local travel,Ride Service,Cash,2026-06-29
+SW01296,demo_user_003,income,59624.0,Salary,Monthly salary,Employer,Bank Transfer,2026-07-01
+SW01297,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-07-02
+SW01298,demo_user_003,expense,564.37,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-03
+SW01299,demo_user_003,expense,642.33,Food,Meal or snacks,Restaurant,Credit Card,2026-07-07
+SW01300,demo_user_003,expense,1348.98,Shopping,Shopping,Retail Store,Credit Card,2026-07-08
+SW01301,demo_user_003,expense,221.98,Transport,Local travel,Ride Service,Credit Card,2026-07-09
+SW01302,demo_user_003,expense,965.14,Shopping,Shopping,Retail Store,Bank Transfer,2026-07-10
+SW01303,demo_user_003,expense,163.13,Transport,Local travel,Ride Service,Credit Card,2026-07-11
+SW01304,demo_user_003,expense,986.07,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-07-12
+SW01305,demo_user_003,expense,1664.15,Shopping,Shopping,Retail Store,Cash,2026-07-12
+SW01306,demo_user_003,expense,2664.38,Groceries,Household groceries,Grocery Store,Debit Card,2026-07-13
+SW01307,demo_user_003,expense,544.31,Other,Miscellaneous,Local Market,Digital Wallet,2026-07-13
+SW01308,demo_user_003,expense,407.85,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-14
+SW01309,demo_user_003,expense,1390.39,Education,Learning expense,Education Center,Debit Card,2026-07-14
+SW01310,demo_user_003,expense,360.97,Other,Miscellaneous,Local Market,Debit Card,2026-07-15
+SW01311,demo_user_003,expense,680.72,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-07-16
+SW01312,demo_user_003,expense,545.62,Food,Meal or snacks,Restaurant,Bank Transfer,2026-07-17
+SW01313,demo_user_003,expense,389.99,Transport,Local travel,Ride Service,Digital Wallet,2026-07-17
+SW01314,demo_user_003,expense,1554.14,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-07-17
+SW01315,demo_user_003,expense,253.97,Transport,Local travel,Ride Service,Debit Card,2026-07-18
+SW01316,demo_user_003,expense,741.93,Utilities,Utility bill,Utility Provider,Credit Card,2026-07-19
+SW01317,demo_user_003,expense,609.18,Food,Meal or snacks,Restaurant,Credit Card,2026-07-20
+SW01318,demo_user_003,expense,258.19,Food,Meal or snacks,Restaurant,Bank Transfer,2026-07-20
+SW01319,demo_user_003,expense,219.39,Transport,Local travel,Ride Service,Credit Card,2026-07-20
+SW01320,demo_user_003,expense,367.87,Other,Miscellaneous,Local Market,Cash,2026-07-20
+SW01321,demo_user_003,expense,550.32,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-21
+SW01322,demo_user_003,expense,194.77,Transport,Local travel,Ride Service,Cash,2026-07-21
+SW01323,demo_user_003,expense,181.6,Transport,Local travel,Ride Service,Debit Card,2026-07-21
+SW01324,demo_user_003,expense,323.99,Food,Meal or snacks,Restaurant,Cash,2026-07-22
+SW01325,demo_user_003,expense,4086.6,Groceries,Household groceries,Grocery Store,Cash,2026-07-22
+SW01326,demo_user_003,expense,207.04,Transport,Local travel,Ride Service,Credit Card,2026-07-22
+SW01327,demo_user_003,expense,1619.38,Health,Health expense,Health Store,Debit Card,2026-07-22
+SW01328,demo_user_003,expense,807.37,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-07-26
+SW01329,demo_user_003,expense,426.35,Transport,Local travel,Ride Service,Credit Card,2026-07-27
+SW01330,demo_user_003,expense,692.79,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-28
+SW01331,demo_user_003,expense,888.04,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-07-28
+SW01332,demo_user_003,expense,2269.1,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-07-29
+SW01333,demo_user_003,expense,9913.04,Shopping,Shopping,Retail Store,Credit Card,2026-07-29
+SW01334,demo_user_003,expense,666.1,Food,Meal or snacks,Restaurant,Digital Wallet,2026-07-30
+SW01335,demo_user_003,expense,617.81,Transport,Local travel,Ride Service,Cash,2026-07-30
+SW01336,demo_user_003,income,59856.0,Salary,Monthly salary,Employer,Bank Transfer,2026-08-01
+SW01337,demo_user_003,expense,628.41,Food,Meal or snacks,Restaurant,Credit Card,2026-08-01
+SW01338,demo_user_003,expense,1590.87,Shopping,Shopping,Retail Store,Bank Transfer,2026-08-02
+SW01339,demo_user_003,expense,558.52,Transport,Local travel,Ride Service,Cash,2026-08-03
+SW01340,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-08-04
+SW01341,demo_user_003,expense,749.06,Food,Meal or snacks,Restaurant,Bank Transfer,2026-08-06
+SW01342,demo_user_003,expense,318.62,Transport,Local travel,Ride Service,Credit Card,2026-08-09
+SW01343,demo_user_003,expense,610.41,Food,Meal or snacks,Restaurant,Bank Transfer,2026-08-10
+SW01344,demo_user_003,expense,1734.43,Groceries,Household groceries,Grocery Store,Debit Card,2026-08-10
+SW01345,demo_user_003,expense,601.89,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-14
+SW01346,demo_user_003,expense,2490.66,Groceries,Household groceries,Grocery Store,Cash,2026-08-14
+SW01347,demo_user_003,expense,1177.51,Other,Miscellaneous,Local Market,Credit Card,2026-08-14
+SW01348,demo_user_003,expense,668.59,Transport,Local travel,Ride Service,Credit Card,2026-08-15
+SW01349,demo_user_003,expense,257.65,Transport,Local travel,Ride Service,Bank Transfer,2026-08-15
+SW01350,demo_user_003,expense,3690.36,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-08-15
+SW01351,demo_user_003,expense,2292.55,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-08-17
+SW01352,demo_user_003,expense,556.4,Food,Meal or snacks,Restaurant,Digital Wallet,2026-08-18
+SW01353,demo_user_003,expense,1886.95,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-08-18
+SW01354,demo_user_003,expense,2180.33,Groceries,Household groceries,Grocery Store,Credit Card,2026-08-18
+SW01355,demo_user_003,expense,1500.16,Education,Learning expense,Education Center,Credit Card,2026-08-19
+SW01356,demo_user_003,expense,665.64,Food,Meal or snacks,Restaurant,Bank Transfer,2026-08-20
+SW01357,demo_user_003,expense,1332.78,Shopping,Shopping,Retail Store,Bank Transfer,2026-08-20
+SW01358,demo_user_003,expense,521.89,Transport,Local travel,Ride Service,Cash,2026-08-21
+SW01359,demo_user_003,expense,995.52,Food,Meal or snacks,Restaurant,Credit Card,2026-08-26
+SW01360,demo_user_003,expense,480.46,Shopping,Shopping,Retail Store,Credit Card,2026-08-26
+SW01361,demo_user_003,expense,777.69,Food,Meal or snacks,Restaurant,Bank Transfer,2026-08-27
+SW01362,demo_user_003,expense,1551.12,Health,Health expense,Health Store,Cash,2026-08-27
+SW01363,demo_user_003,expense,329.94,Transport,Local travel,Ride Service,Debit Card,2026-08-28
+SW01364,demo_user_003,income,60088.0,Salary,Monthly salary,Employer,Bank Transfer,2026-09-01
+SW01365,demo_user_003,expense,470.6,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-01
+SW01366,demo_user_003,expense,203.42,Other,Miscellaneous,Local Market,Credit Card,2026-09-01
+SW01367,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-09-02
+SW01368,demo_user_003,expense,617.27,Utilities,Utility bill,Utility Provider,Bank Transfer,2026-09-02
+SW01369,demo_user_003,expense,1433.3,Utilities,Utility bill,Utility Provider,Cash,2026-09-03
+SW01370,demo_user_003,expense,251.49,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-04
+SW01371,demo_user_003,expense,1698.56,Education,Learning expense,Education Center,Debit Card,2026-09-04
+SW01372,demo_user_003,expense,442.76,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-09-05
+SW01373,demo_user_003,expense,240.65,Transport,Local travel,Ride Service,Bank Transfer,2026-09-06
+SW01374,demo_user_003,expense,434.34,Transport,Local travel,Ride Service,Cash,2026-09-06
+SW01375,demo_user_003,expense,240.85,Food,Meal or snacks,Restaurant,Bank Transfer,2026-09-07
+SW01376,demo_user_003,expense,506.63,Food,Meal or snacks,Restaurant,Debit Card,2026-09-09
+SW01377,demo_user_003,expense,560.67,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-09-09
+SW01378,demo_user_003,expense,364.4,Food,Meal or snacks,Restaurant,Debit Card,2026-09-10
+SW01379,demo_user_003,expense,297.55,Transport,Local travel,Ride Service,Bank Transfer,2026-09-10
+SW01380,demo_user_003,expense,870.5,Entertainment,Leisure,Entertainment Venue,Cash,2026-09-10
+SW01381,demo_user_003,expense,3757.76,Shopping,Shopping,Retail Store,Digital Wallet,2026-09-11
+SW01382,demo_user_003,expense,391.71,Food,Meal or snacks,Restaurant,Cash,2026-09-12
+SW01383,demo_user_003,expense,342.52,Other,Miscellaneous,Local Market,Credit Card,2026-09-13
+SW01384,demo_user_003,expense,5329.84,Groceries,Household groceries,Grocery Store,Credit Card,2026-09-14
+SW01385,demo_user_003,expense,11864.28,Shopping,Shopping,Retail Store,Credit Card,2026-09-15
+SW01386,demo_user_003,expense,261.55,Transport,Local travel,Ride Service,Digital Wallet,2026-09-16
+SW01387,demo_user_003,expense,552.66,Utilities,Utility bill,Utility Provider,Digital Wallet,2026-09-17
+SW01388,demo_user_003,expense,241.66,Food,Meal or snacks,Restaurant,Credit Card,2026-09-18
+SW01389,demo_user_003,expense,3468.1,Groceries,Household groceries,Grocery Store,Credit Card,2026-09-18
+SW01390,demo_user_003,expense,257.4,Transport,Local travel,Ride Service,Credit Card,2026-09-19
+SW01391,demo_user_003,expense,420.29,Food,Meal or snacks,Restaurant,Debit Card,2026-09-20
+SW01392,demo_user_003,expense,201.64,Transport,Local travel,Ride Service,Digital Wallet,2026-09-20
+SW01393,demo_user_003,expense,905.95,Utilities,Utility bill,Utility Provider,Debit Card,2026-09-21
+SW01394,demo_user_003,expense,198.93,Food,Meal or snacks,Restaurant,Credit Card,2026-09-22
+SW01395,demo_user_003,expense,207.39,Food,Meal or snacks,Restaurant,Cash,2026-09-22
+SW01396,demo_user_003,expense,645.55,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-09-22
+SW01397,demo_user_003,expense,1443.65,Health,Health expense,Health Store,Bank Transfer,2026-09-22
+SW01398,demo_user_003,expense,449.7,Food,Meal or snacks,Restaurant,Debit Card,2026-09-23
+SW01399,demo_user_003,expense,323.66,Transport,Local travel,Ride Service,Credit Card,2026-09-23
+SW01400,demo_user_003,expense,568.59,Utilities,Utility bill,Utility Provider,Debit Card,2026-09-23
+SW01401,demo_user_003,expense,130.47,Transport,Local travel,Ride Service,Cash,2026-09-24
+SW01402,demo_user_003,expense,477.14,Food,Meal or snacks,Restaurant,Debit Card,2026-09-26
+SW01403,demo_user_003,expense,439.89,Transport,Local travel,Ride Service,Debit Card,2026-09-26
+SW01404,demo_user_003,expense,743.45,Other,Miscellaneous,Local Market,Cash,2026-09-26
+SW01405,demo_user_003,expense,501.24,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-28
+SW01406,demo_user_003,expense,214.75,Transport,Local travel,Ride Service,Digital Wallet,2026-09-29
+SW01407,demo_user_003,expense,244.52,Food,Meal or snacks,Restaurant,Cash,2026-09-30
+SW01408,demo_user_003,expense,356.25,Food,Meal or snacks,Restaurant,Digital Wallet,2026-09-30
+SW01409,demo_user_003,expense,206.89,Transport,Local travel,Ride Service,Digital Wallet,2026-09-30
+SW01410,demo_user_003,income,60320.0,Salary,Monthly salary,Employer,Bank Transfer,2026-10-01
+SW01411,demo_user_003,expense,201.54,Food,Meal or snacks,Restaurant,Digital Wallet,2026-10-01
+SW01412,demo_user_003,expense,288.73,Food,Meal or snacks,Restaurant,Cash,2026-10-01
+SW01413,demo_user_003,expense,1977.74,Groceries,Household groceries,Grocery Store,Cash,2026-10-01
+SW01414,demo_user_003,expense,390.43,Transport,Local travel,Ride Service,Digital Wallet,2026-10-01
+SW01415,demo_user_003,expense,709.28,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-10-01
+SW01416,demo_user_003,expense,326.25,Transport,Local travel,Ride Service,Credit Card,2026-10-04
+SW01417,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-10-05
+SW01418,demo_user_003,expense,433.68,Food,Meal or snacks,Restaurant,Debit Card,2026-10-05
+SW01419,demo_user_003,expense,2477.37,Utilities,Utility bill,Utility Provider,Debit Card,2026-10-05
+SW01420,demo_user_003,expense,638.66,Food,Meal or snacks,Restaurant,Debit Card,2026-10-06
+SW01421,demo_user_003,expense,2540.76,Groceries,Household groceries,Grocery Store,Bank Transfer,2026-10-06
+SW01422,demo_user_003,expense,268.96,Transport,Local travel,Ride Service,Bank Transfer,2026-10-06
+SW01423,demo_user_003,expense,1160.71,Utilities,Utility bill,Utility Provider,Debit Card,2026-10-06
+SW01424,demo_user_003,expense,504.55,Other,Miscellaneous,Local Market,Digital Wallet,2026-10-06
+SW01425,demo_user_003,expense,483.52,Food,Meal or snacks,Restaurant,Credit Card,2026-10-08
+SW01426,demo_user_003,expense,160.75,Transport,Local travel,Ride Service,Bank Transfer,2026-10-08
+SW01427,demo_user_003,expense,260.09,Transport,Local travel,Ride Service,Digital Wallet,2026-10-08
+SW01428,demo_user_003,expense,239.53,Transport,Local travel,Ride Service,Debit Card,2026-10-08
+SW01429,demo_user_003,expense,334.79,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-09
+SW01430,demo_user_003,expense,278.72,Transport,Local travel,Ride Service,Debit Card,2026-10-10
+SW01431,demo_user_003,expense,188.27,Transport,Local travel,Ride Service,Digital Wallet,2026-10-10
+SW01432,demo_user_003,expense,351.66,Food,Meal or snacks,Restaurant,Credit Card,2026-10-11
+SW01433,demo_user_003,expense,249.49,Food,Meal or snacks,Restaurant,Cash,2026-10-11
+SW01434,demo_user_003,expense,328.85,Transport,Local travel,Ride Service,Bank Transfer,2026-10-11
+SW01435,demo_user_003,expense,199.8,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-12
+SW01436,demo_user_003,expense,254.37,Transport,Local travel,Ride Service,Debit Card,2026-10-12
+SW01437,demo_user_003,expense,912.01,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-10-12
+SW01438,demo_user_003,expense,2372.91,Groceries,Household groceries,Grocery Store,Credit Card,2026-10-14
+SW01439,demo_user_003,expense,432.21,Food,Meal or snacks,Restaurant,Digital Wallet,2026-10-15
+SW01440,demo_user_003,expense,1509.82,Health,Health expense,Health Store,Cash,2026-10-15
+SW01441,demo_user_003,expense,470.67,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-16
+SW01442,demo_user_003,expense,176.78,Transport,Local travel,Ride Service,Credit Card,2026-10-16
+SW01443,demo_user_003,expense,1368.74,Groceries,Household groceries,Grocery Store,Credit Card,2026-10-17
+SW01444,demo_user_003,expense,2595.65,Groceries,Household groceries,Grocery Store,Cash,2026-10-18
+SW01445,demo_user_003,expense,914.59,Utilities,Utility bill,Utility Provider,Credit Card,2026-10-18
+SW01446,demo_user_003,expense,1057.42,Entertainment,Leisure,Entertainment Venue,Digital Wallet,2026-10-19
+SW01447,demo_user_003,expense,237.13,Transport,Local travel,Ride Service,Debit Card,2026-10-20
+SW01448,demo_user_003,expense,380.75,Food,Meal or snacks,Restaurant,Cash,2026-10-21
+SW01449,demo_user_003,expense,421.72,Transport,Local travel,Ride Service,Bank Transfer,2026-10-21
+SW01450,demo_user_003,expense,784.35,Health,Health expense,Health Store,Credit Card,2026-10-21
+SW01451,demo_user_003,expense,1786.45,Education,Learning expense,Education Center,Digital Wallet,2026-10-21
+SW01452,demo_user_003,expense,477.66,Food,Meal or snacks,Restaurant,Credit Card,2026-10-23
+SW01453,demo_user_003,expense,902.62,Groceries,Household groceries,Grocery Store,Debit Card,2026-10-24
+SW01454,demo_user_003,expense,408.72,Food,Meal or snacks,Restaurant,Cash,2026-10-25
+SW01455,demo_user_003,expense,491.55,Food,Meal or snacks,Restaurant,Credit Card,2026-10-25
+SW01456,demo_user_003,expense,383.09,Food,Meal or snacks,Restaurant,Debit Card,2026-10-26
+SW01457,demo_user_003,expense,198.15,Food,Meal or snacks,Restaurant,Digital Wallet,2026-10-26
+SW01458,demo_user_003,expense,355.16,Transport,Local travel,Ride Service,Debit Card,2026-10-27
+SW01459,demo_user_003,expense,230.62,Transport,Local travel,Ride Service,Digital Wallet,2026-10-28
+SW01460,demo_user_003,expense,284.04,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-29
+SW01461,demo_user_003,expense,4566.34,Shopping,Shopping,Retail Store,Bank Transfer,2026-10-29
+SW01462,demo_user_003,expense,1010.17,Other,Miscellaneous,Local Market,Bank Transfer,2026-10-29
+SW01463,demo_user_003,expense,437.54,Food,Meal or snacks,Restaurant,Cash,2026-10-30
+SW01464,demo_user_003,expense,309.4,Food,Meal or snacks,Restaurant,Bank Transfer,2026-10-30
+SW01465,demo_user_003,expense,105.05,Transport,Local travel,Ride Service,Bank Transfer,2026-10-30
+SW01466,demo_user_003,income,60552.0,Salary,Monthly salary,Employer,Bank Transfer,2026-11-01
+SW01467,demo_user_003,expense,414.16,Food,Meal or snacks,Restaurant,Digital Wallet,2026-11-02
+SW01468,demo_user_003,expense,519.58,Food,Meal or snacks,Restaurant,Debit Card,2026-11-03
+SW01469,demo_user_003,expense,3533.83,Groceries,Household groceries,Grocery Store,Cash,2026-11-03
+SW01470,demo_user_003,expense,456.99,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-11-03
+SW01471,demo_user_003,expense,1630.34,Education,Learning expense,Education Center,Cash,2026-11-03
+SW01472,demo_user_003,expense,14000.0,Rent,Monthly rent,Landlord,Bank Transfer,2026-11-04
+SW01473,demo_user_003,expense,396.05,Entertainment,Leisure,Entertainment Venue,Credit Card,2026-11-04
+SW01474,demo_user_003,expense,504.57,Food,Meal or snacks,Restaurant,Debit Card,2026-11-06
+SW01475,demo_user_003,expense,1730.65,Groceries,Household groceries,Grocery Store,Digital Wallet,2026-11-08
+SW01476,demo_user_003,expense,711.98,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-11-08
+SW01477,demo_user_003,expense,520.14,Entertainment,Leisure,Entertainment Venue,Cash,2026-11-08
+SW01478,demo_user_003,expense,420.56,Food,Meal or snacks,Restaurant,Cash,2026-11-09
+SW01479,demo_user_003,expense,401.48,Food,Meal or snacks,Restaurant,Debit Card,2026-11-09
+SW01480,demo_user_003,expense,867.2,Transport,Local travel,Ride Service,Debit Card,2026-11-09
+SW01481,demo_user_003,expense,325.95,Food,Meal or snacks,Restaurant,Debit Card,2026-11-13
+SW01482,demo_user_003,expense,286.26,Food,Meal or snacks,Restaurant,Debit Card,2026-11-13
+SW01483,demo_user_003,expense,765.27,Other,Miscellaneous,Local Market,Cash,2026-11-13
+SW01484,demo_user_003,expense,451.01,Food,Meal or snacks,Restaurant,Bank Transfer,2026-11-14
+SW01485,demo_user_003,expense,653.38,Food,Meal or snacks,Restaurant,Cash,2026-11-15
+SW01486,demo_user_003,expense,252.27,Food,Meal or snacks,Restaurant,Debit Card,2026-11-16
+SW01487,demo_user_003,expense,305.47,Food,Meal or snacks,Restaurant,Bank Transfer,2026-11-16
+SW01488,demo_user_003,expense,1969.85,Utilities,Utility bill,Utility Provider,Debit Card,2026-11-16
+SW01489,demo_user_003,expense,579.56,Food,Meal or snacks,Restaurant,Debit Card,2026-11-17
+SW01490,demo_user_003,expense,493.28,Entertainment,Leisure,Entertainment Venue,Debit Card,2026-11-17
+SW01491,demo_user_003,expense,4132.69,Shopping,Shopping,Retail Store,Cash,2026-11-18
+SW01492,demo_user_003,expense,2317.22,Health,Health expense,Health Store,Bank Transfer,2026-11-18
+SW01493,demo_user_003,expense,404.6,Food,Meal or snacks,Restaurant,Credit Card,2026-11-19
+SW01494,demo_user_003,expense,1300.6,Groceries,Household groceries,Grocery Store,Cash,2026-11-20
+SW01495,demo_user_003,expense,885.99,Other,Miscellaneous,Local Market,Debit Card,2026-11-20
+SW01496,demo_user_003,expense,1761.18,Groceries,Household groceries,Grocery Store,Debit Card,2026-11-22
+SW01497,demo_user_003,expense,1838.28,Utilities,Utility bill,Utility Provider,Credit Card,2026-11-23
+SW01498,demo_user_003,expense,897.64,Transport,Local travel,Ride Service,Digital Wallet,2026-11-24
+SW01499,demo_user_003,expense,1006.38,Utilities,Utility bill,Utility Provider,Cash,2026-11-24
+SW01500,demo_user_003,expense,697.28,Transport,Local travel,Ride Service,Credit Card,2026-11-25
+SW01501,demo_user_003,expense,973.12,Transport,Local travel,Ride Service,Debit Card,2026-11-25
+SW01502,demo_user_003,expense,500.29,Entertainment,Leisure,Entertainment Venue,Bank Transfer,2026-11-29
+SW01503,demo_user_003,expense,417.68,Food,Meal or snacks,Restaurant,Debit Card,2026-11-30
+SW01504,demo_user_003,expense,2490.14,Groceries,Household groceries,Grocery Store,Cash,2026-11-30
