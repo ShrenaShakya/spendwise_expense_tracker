@@ -26,10 +26,11 @@ CREATE TABLE IF NOT EXISTS transactions (
 );
 
 CREATE TABLE IF NOT EXISTS budgets (
-    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    month TEXT NOT NULL,
     category TEXT NOT NULL,
     amount_paisa INTEGER NOT NULL CHECK (amount_paisa > 0),
-    PRIMARY KEY (user_id, category)
+    PRIMARY KEY (user_id, month,category)
 );
 
 CREATE INDEX IF NOT EXISTS idx_transactions_user
@@ -44,14 +45,55 @@ def get_connection():
 
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA foreign_key = ON")
+    conn.execute("PRAGMA foreign_keys = ON")
 
     return conn
-
+# 5. Initialize database
 def init_db():
     with get_connection() as conn:
         conn.executescript(SCHEMA)
+        
+# 6. Migrate budgets table
+def migrate_budgets():
+    conn = get_connection()
 
+    try:
+        columns = {
+            row["name"]
+            for row in conn.execute("PRAGMA table_info(budgets)")
+        }
+
+        if "month" in columns:
+            print("Budgets table already has a month column.")
+            return
+
+        conn.execute("ALTER TABLE budgets RENAME TO old_budgets")
+
+        conn.execute("""
+            CREATE TABLE budgets (
+                user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                month TEXT NOT NULL,
+                category TEXT NOT NULL,
+                amount_paisa INTEGER NOT NULL CHECK (amount_paisa > 0),
+                PRIMARY KEY (user_id, month, category)
+            )
+        """)
+
+        conn.execute("DROP TABLE old_budgets")
+        conn.commit()
+
+        print("Budgets table migration completed.")
+
+    except Exception:
+        conn.rollback()
+        raise
+
+    finally:
+        conn.close()
+        
+        
+# 7. Run database initialization and migration
 if __name__ == "__main__":
     init_db()
+    migrate_budgets()
     print("Database ready:", DB_PATH)
