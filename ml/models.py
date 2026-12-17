@@ -59,6 +59,13 @@ def predict_next_month(expenses, current_month):
     def as_percent(errors):
         return round(float(np.mean(errors)) * 100, 1) if errors else None
 
+    if len(y) < 6:
+        reliability = "Limited history"
+    elif len(y) < 12:
+        reliability = "Moderate history"
+    else:
+        reliability = "More historical data"
+
     return {
         "ready": True,
         "month": str(current_month),
@@ -66,6 +73,7 @@ def predict_next_month(expenses, current_month):
         "average": round(float(y.mean()), 2),
         "model_error_pct": as_percent(lr_errors),
         "baseline_error_pct": as_percent(avg_errors),
+        "reliability":reliability,
         "history": [
             {"month": str(m), "amount": round(float(v), 2)}
             for m, v in monthly.items()
