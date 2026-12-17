@@ -1,4 +1,3 @@
-
 import sqlite3
 from functools import wraps
 
@@ -66,19 +65,20 @@ def register():
 
 @bp.post("/login")
 def login():
-    username, _, password = read_credentials()
+    _, email, password = read_credentials()
     conn = get_connection()
     try:
-        user = conn.execute("SELECT * FROM users WHERE username = ?", (username,)).fetchone()
+        user = conn.execute("SELECT * FROM users WHERE email = ?", (email,)).fetchone()
     finally:
         conn.close()
 
     if not user or not check_password_hash(user["password_hash"], password):
-        return jsonify(error="Wrong username or password."), 401
+        return jsonify(error="Wrong email or password."), 401
 
     session.clear()
-    session["user_id"], session["username"] = user["id"], user["username"]
-    return jsonify(username=username)
+    session["user_id"]= user["id"]
+    session["username"] = user["username"]
+    return jsonify(username=user["username"])
 
 
 @bp.post("/logout")

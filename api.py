@@ -8,6 +8,8 @@ from flask import Blueprint, jsonify, request, session
 from auth import login_required
 from db import get_connection
 
+from ml.models import find_unusual, predict_next_month
+
 bp = Blueprint("api", __name__, url_prefix="/api")
 
 CATEGORIES = {
@@ -486,5 +488,24 @@ def dashboard():
         categories=category_totals(df, month),
         recent=recent_items
     )
+
+@bp.get("/predictions")
+@login_required
+def predictions():
+    df = load_frame()
+    current = pd.Period(date.today(), freq="M")
+    
+    return jsonify(
+        predict_next_month(df[df["type"] == "expense"], current)
+        )
+
+@bp.get("/anomalies")
+@login_required
+def anomalies():
+    df = load_frame()
+
+    return jsonify(
+        find_unusual(df[df["type"] == "expense"])
+        )
 
     
